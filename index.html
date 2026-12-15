@@ -1,305 +1,281 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sushma Niresh | AI/ML Engineer</title>
-<meta name="description" content="AI/ML engineer. LLM pipelines, computer vision and on-device inference. Case studies with the code.">
-<meta property="og:title" content="Sushma Niresh | AI/ML Engineer">
-<meta property="og:description" content="AI/ML engineer. LLM pipelines, computer vision and on-device inference. Case studies with the code.">
-<meta property="og:image" content="og.png">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<meta name="description" content="Sushma Niresh, AI engineer: LLM systems, RAG pipelines and the evals that prove they work.">
+<meta name="theme-color" content="#05070d">
+<title>Sushma Niresh | AI Engineer · LLM systems, RAG & evals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#fff}
-a{color:#111}a:hover{color:#666}
-.mono{font-family:'JetBrains Mono',monospace}
-.wrap{max-width:1168px;margin:0 auto;padding:0 clamp(16px,4.4vw,56px);width:100%;min-width:0;box-sizing:border-box}
-.label{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#666}
-.rule{border-top:1px solid #111}
-.g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
-.g12>*{min-width:0}
-.h1{margin:0;font-size:clamp(44px,7.4vw,92px);line-height:.95;letter-spacing:-.04em;font-weight:500}
-.h2{margin:0;font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.03em;font-weight:500}
-.lede{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.45;color:#333}
-.nav a{text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.stats .v{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.03em;font-weight:500;margin-top:4px}
-.stats .v .label{display:block;margin-top:6px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.card{border:1px solid #111;text-decoration:none;color:#111;display:flex;flex-direction:column;background:#fff}
-.card:hover{background:#111;color:#fff}
-.card:hover .label{color:#bbb}
-.card:hover svg *{stroke:#fff}
-.card:hover svg .fill,.card:hover svg circle,.card:hover svg rect{fill:#fff}
-.card .art{height:220px;border-bottom:1px solid currentColor;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.card .art svg{width:100%;height:100%}
-.card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px}
-.card h3{margin:0;font-size:22px;letter-spacing:-.02em;font-weight:500;line-height:1.15}
-.card p{margin:0;font-size:14px;line-height:1.45}
-.nda{border-top:1px solid #444;padding:22px 0;display:grid;grid-template-columns:3fr 5fr 3fr 1fr;gap:24px;align-items:start}
-.nda h4{margin:0;font-size:18px;font-weight:500;letter-spacing:-.01em}
-.nda p{margin:0;font-size:14px;line-height:1.5}
-.more{border-top:1px solid #444;padding:16px 0;display:grid;grid-template-columns:3fr 8fr 1fr;gap:24px;font-size:14px;line-height:1.5}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border:1px solid #111;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
-.btn.solid{background:#111;color:#fff}
-.btn.solid:hover{background:#333;color:#fff}
-.concept{border-top:1px solid #111;padding-top:16px;display:flex;flex-direction:column;gap:14px;grid-column:span 3}
-.concept h3{margin:0;font-size:20px;font-weight:500;letter-spacing:-.02em;line-height:1.2}
-.concept p{margin:0;font-size:14px;line-height:1.5;color:#333}
-.concept svg{width:100%;max-width:200px;height:auto}
-.scroll{overflow-x:auto}
-.scroll svg{min-width:900px;width:100%;height:auto}
-.about p{margin:0 0 16px;font-size:clamp(17px,1.5vw,19px);line-height:1.55;color:#222}
-.about p:last-child{margin:0}
-.fact{border-top:1px solid #111;padding:10px 0 14px;font-size:14px;line-height:1.45}
-.fact .label{display:block;margin-bottom:4px}
-@media (max-width:900px){
-  .g12{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:20px}
-  .g12>*{grid-column:1 / -1 !important;justify-self:stretch !important}
-  .concept{grid-column:span 2 !important}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cards{grid-template-columns:1fr}
-  .nda,.more{grid-template-columns:1fr;gap:10px}
-  .nda .tag,.more .tag{text-align:left !important}
-  .hero-art{max-width:260px}
+:root{--a:#ff6b5b;--ad:#e2483a;--soft:#fff0ed;--ink:#16181d;--mu:#5f6672;--ln:#eceef1;--bg:#f4f3ef;--g:14px}
+*{box-sizing:border-box} html,body{height:100%;margin:0}
+body{font-family:Inter,-apple-system,sans-serif;color:var(--ink);background:var(--bg);font-size:clamp(11px,1.45vh,14px)}
+a{color:inherit;text-decoration:none} button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer}
+.mono{font-family:"JetBrains Mono",monospace}
+.bento{height:100vh;padding:var(--g);display:grid;gap:var(--g);
+ grid-template-columns:repeat(12,1fr);grid-template-rows:1.08fr 1.08fr 1fr 1fr 1.12fr .78fr;
+ grid-template-areas:
+ "pf pf pf ft ft ft ft ft xp xp xp xp"
+ "pf pf pf ft ft ft ft ft xp xp xp xp"
+ "pf pf pf pj pj pj pj pj pj sk sk sk"
+ "ab ab ab pj pj pj pj pj pj sk sk sk"
+ "ab ab ab pj pj pj pj pj pj nw nw nw"
+ "st st st pj pj pj pj pj pj ct ct ct"}
+.t{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:clamp(12px,2vh,20px);overflow:hidden;position:relative;min-height:0;display:flex;flex-direction:column}
+.h{font-size:.78em;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--ad);margin:0 0 1.1vh;display:flex;justify-content:space-between;align-items:center}
+.h small{letter-spacing:.05em;font-weight:500;color:#9ca3af;text-transform:none}
+/* profile */
+.pf{grid-area:pf;background:radial-gradient(circle at 50% 34%,#fff 0,#fff 30%,#fff6f4 70%);align-items:center;justify-content:center;text-align:center}
+.rings{position:absolute;left:50%;top:34%;pointer-events:none}
+.rings i{position:absolute;border:1px solid #f3d6d1;border-radius:50%;transform:translate(-50%,-50%);animation:pu 4s ease-out infinite}
+.rings i:nth-child(1){width:22vh;height:22vh} .rings i:nth-child(2){width:32vh;height:32vh;animation-delay:.6s} .rings i:nth-child(3){width:44vh;height:44vh;animation-delay:1.2s}
+@keyframes pu{0%,100%{opacity:.4}50%{opacity:1}}
+.av{position:relative;width:15vh;height:15vh;border-radius:50%;object-fit:cover;box-shadow:0 0 0 5px #fff,0 14px 30px -10px rgba(0,0,0,.35)}
+.pf h1{position:relative;font-size:clamp(20px,3.3vh,32px);letter-spacing:-.03em;margin:2vh 0 .4vh}
+.role{position:relative;font-size:.75em;letter-spacing:.32em;text-transform:uppercase;color:var(--mu)}
+.type{position:relative;font-weight:800;color:var(--a);font-size:clamp(14px,2.2vh,20px);min-height:1.4em;margin:1.2vh 0}
+.caret{display:inline-block;width:2px;height:1em;background:var(--a);margin-left:3px;vertical-align:-.15em;animation:bl 1s steps(1) infinite} @keyframes bl{50%{opacity:0}}
+.pill{position:relative;display:inline-flex;gap:6px;align-items:center;font-size:.82em;font-weight:600;color:var(--ad);background:var(--soft);padding:5px 11px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;background:#22c55e}
+.soc{position:relative;display:flex;gap:9px;margin-top:1.8vh}
+.soc a{width:4.4vh;height:4.4vh;min-width:30px;min-height:30px;border-radius:50%;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;transition:.2s}
+.soc a:hover{border-color:var(--a);transform:translateY(-2px)} .soc svg{width:45%;height:45%;fill:#374151}
+.btn{position:relative;margin-top:1.8vh;display:inline-block;padding:1vh 18px;border-radius:10px;background:var(--ink);color:#fff;font-weight:600;font-size:.95em} .btn:hover{background:var(--a)}
+/* featured */
+.ft{grid-area:ft;flex-direction:row;padding:0;cursor:pointer;transition:.2s} .ft:hover,.pt:hover,.xr:hover{transform:translateY(-2px)}
+.ft .im{flex:1.15;background:#16181d;overflow:hidden} .ft .im img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
+.ft .tx{flex:1;padding:clamp(12px,2vh,20px);display:flex;flex-direction:column;gap:.8vh}
+.ft h2{font-size:clamp(15px,2.2vh,21px);margin:0;letter-spacing:-.02em;line-height:1.2} .ft p{margin:0;color:var(--mu);line-height:1.45}
+.mx{display:flex;gap:8px;margin-top:auto} .mx div{flex:1;background:var(--soft);border-radius:10px;padding:.8vh 10px} .mx b{display:block;font-size:1.45em} .mx span{font-size:.8em;color:var(--mu)}
+/* experience */
+.xp{grid-area:xp} .xl{display:flex;flex-direction:column;gap:0;flex:1;justify-content:space-between;min-height:0}
+.xr{display:flex;align-items:center;gap:10px;padding:.35vh 8px;border-radius:12px;transition:.2s} .xr:hover{background:#f7f7f5}
+.lg{flex:none;width:3.4vh;height:3.4vh;min-width:24px;min-height:24px;border-radius:10px;color:#fff;font-weight:800;font-size:.8em;display:flex;align-items:center;justify-content:center}
+.xt{flex:1;min-width:0} .xt b{display:block;font-size:1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .xt small{color:var(--ad);font-weight:600;font-size:.85em}
+.xd{font-size:.8em;color:#9ca3af;white-space:nowrap}
+/* projects */
+.pj{grid-area:pj}
+.fl{display:flex;gap:4px;background:var(--soft);padding:3px;border-radius:999px}
+.fl button{font-size:.95em;letter-spacing:.06em;padding:4px 10px;border-radius:999px;color:var(--ad);font-weight:700} .fl button.on{background:var(--a);color:#fff}
+.pg{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:10px;min-height:0}
+.pt{display:flex;flex-direction:column;border:1px solid var(--ln);border-radius:14px;overflow:hidden;background:#fff;min-height:0;transition:.2s}
+.pt:hover{box-shadow:0 12px 24px -14px rgba(0,0,0,.3);border-color:#f3c9c3}
+.pa{flex:1;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center} .pa svg{width:100%;height:100%;display:block}
+.pc{padding:.7vh 9px .9vh;display:flex;flex-direction:column;gap:3px} .pc b{font-size:.9em;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.st{font-style:normal;font-size:.7em;font-weight:700;padding:1px 7px;border-radius:999px;align-self:flex-start}
+.s-code{background:#dcfce7;color:#166534} .s-wip{background:#fef3c7;color:#92400e} .s-priv{background:#f3f4f6;color:#4b5563} .s-nda{background:#e0e7ff;color:#3730a3}
+.pt.hide{display:none}
+/* skills */
+.sk{grid-area:sk} .ic{flex:1;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,1fr);gap:.6vh 6px;place-items:center}
+.ico{position:relative} .ico img{width:4.6vh;height:4.6vh;min-width:30px;min-height:30px;padding:22%;border-radius:50%;border:1.5px solid #e6e7ea;background:#fff;object-fit:contain;transition:.2s;display:block}
+.ico:hover img{border-color:var(--a);transform:scale(1.12)}
+.tt{position:absolute;bottom:110%;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:11px;padding:3px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:.15s;z-index:5}
+.ico:hover .tt{opacity:1}
+/* about / stats / now / contact */
+.ab{grid-area:ab} .ab h3{margin:0 0 .8vh;font-size:clamp(15px,2.1vh,20px);letter-spacing:-.02em} .ab h3 u{text-decoration-color:var(--a);text-decoration-thickness:3px;text-underline-offset:4px}
+.ab p{margin:0;color:#374151;line-height:1.55}
+.st4{grid-area:st;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;padding:0} .st4 div{padding:1vh 12px;border-left:1px solid var(--ln);display:flex;flex-direction:column;justify-content:center} .st4 div:first-child{border:0}
+.st4 b{font-size:clamp(15px,2.4vh,22px);letter-spacing:-.02em} .st4 span{font-size:.75em;color:var(--mu);line-height:1.3}
+.nw{grid-area:nw} .nw ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.5vh} .nw li{display:flex;gap:8px;line-height:1.35} .nw li em{font-style:normal;font-size:.72em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9ca3af;width:64px;flex:none;padding-top:2px}
+.ct{grid-area:ct;background:var(--a);color:#fff;border:0;justify-content:center} .ct h3{margin:0 0 .4vh;font-size:clamp(15px,2.2vh,21px);letter-spacing:-.02em} .ct p{margin:0 0 1vh;opacity:.9}
+.ct .row{display:flex;gap:8px;flex-wrap:wrap} .ct a{background:#fff;color:var(--ink);font-weight:600;padding:.7vh 12px;border-radius:9px;font-size:.92em} .ct a:hover{background:var(--ink);color:#fff}
+/* modal */
+.mod{position:fixed;inset:0;background:rgba(22,24,29,.45);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.mod.on{display:flex} .mb{background:#fff;border-radius:22px;max-width:620px;width:100%;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.5);animation:pop .2s ease}
+@keyframes pop{from{transform:scale(.96);opacity:0}}
+.mb .ma{height:220px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#16181d} .mb .ma svg,.mb .ma img{width:100%;height:100%;object-fit:cover;object-position:left top;display:block}
+.mb .mc{padding:22px 24px 24px;font-size:15px} .mb .tg{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ad)}
+.mb h3{margin:6px 0 8px;font-size:22px;letter-spacing:-.02em} .mb p,.mb li{color:#374151;line-height:1.6} .mb ul{padding-left:18px;margin:6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0} .chip{font-family:"JetBrains Mono",monospace;font-size:12px;padding:3px 9px;border-radius:999px;background:#f3f4f6}
+.mb .go{display:inline-block;margin-top:4px;padding:10px 16px;border-radius:10px;background:var(--ink);color:#fff;font-weight:600;font-size:14px} .mb .go:hover{background:var(--a)}
+.x{position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:50%;background:#fff;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,.2);text-align:center}
+/* small screens: stack and scroll */
+@media (max-width:1000px),(max-height:620px){
+ .bento{height:auto;grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"pf" "ab" "st" "ft" "xp" "pj" "sk" "nw" "ct";font-size:14px}
+ .pf{padding:40px 16px} .ft{flex-direction:column} .ft .im{height:200px} .pg{grid-template-columns:1fr 1fr;grid-template-rows:none} .pa{height:110px;flex:none}
+ .ic{grid-template-rows:none;gap:14px 6px} .st4{grid-template-columns:1fr 1fr} .st4 div{padding:14px}
 }
-@media (max-width:560px){
-  .concept{grid-column:1 / -1 !important}
-  .stats{grid-template-columns:1fr}
-  .nav .links a:not(.keep){display:none}
-  .card .art{height:180px}
+
+.ph{position:relative;width:16vh;height:19.5vh;min-width:110px;min-height:134px;margin-top:.5vh}
+.ph img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:999px 999px 18px 18px;border:4px solid #fff;box-shadow:0 18px 34px -14px rgba(226,72,58,.55);display:block;transition:transform .3s}
+.ph:hover img{transform:rotate(-2deg) translateY(-3px)}
+.ph .blob{position:absolute;inset:0;transform:translate(10px,10px) rotate(4deg);border-radius:999px 999px 18px 18px;background:linear-gradient(160deg,#ff8a7a,#ff6b5b 60%,#e2483a)}
+.ph .dot{position:absolute;right:-4px;bottom:14%;width:18px;height:18px;border-radius:50%;background:#22c55e;border:3px solid #fff;box-shadow:0 0 0 4px rgba(34,197,94,.25);animation:pu 2s infinite}
+.pf h1{margin-top:1.6vh!important}
+.pf{background:radial-gradient(circle at 50% 30%,#fff 0,#fff 35%,#fff3f0 100%)}
+
+/* ===== FUTURISTIC THEME ===== */
+:root{--a:#22d3ee;--ad:#67e8f9;--v:#a78bfa;--soft:rgba(34,211,238,.08);--ink:#e8ecf5;--mu:#8b93a7;--ln:rgba(148,163,255,.14);--bg:#05070d}
+body{background:var(--bg);color:var(--ink);
+ background-image:radial-gradient(1200px 600px at 15% -10%,rgba(167,139,250,.18),transparent 60%),radial-gradient(900px 500px at 110% 110%,rgba(34,211,238,.14),transparent 60%),linear-gradient(rgba(148,163,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,255,.05) 1px,transparent 1px);
+ background-size:auto,auto,32px 32px,32px 32px}
+.t{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--ln);backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 20px 40px -24px rgba(0,0,0,.8);transition:border-color .25s,box-shadow .25s}
+.t:hover{border-color:rgba(34,211,238,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(34,211,238,.08),0 0 32px -8px rgba(34,211,238,.25)}
+.t::before,.t::after{content:"";position:absolute;width:14px;height:14px;border:1.5px solid rgba(34,211,238,.55);pointer-events:none;z-index:3}
+.t::before{top:8px;left:8px;border-right:0;border-bottom:0;border-radius:6px 0 0 0}
+.t::after{bottom:8px;right:8px;border-left:0;border-top:0;border-radius:0 0 6px 0}
+.h{font-family:"JetBrains Mono",monospace;font-weight:600;letter-spacing:.08em;text-transform:lowercase;color:var(--a);text-shadow:0 0 12px rgba(34,211,238,.45)}
+.h small{color:#5b6479;font-family:"JetBrains Mono",monospace}
+.live{display:inline-flex;align-items:center;gap:6px;color:#4ade80!important} .live i{width:6px;height:6px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80;animation:pu 1.4s infinite}
+/* profile */
+.pf{background:radial-gradient(circle at 50% 30%,rgba(34,211,238,.12),transparent 60%),linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
+.holo{position:relative;width:17vh;height:17vh;min-width:110px;min-height:110px;display:flex;align-items:center;justify-content:center}
+.holo img{position:relative;width:84%;height:84%;border-radius:50%;object-fit:cover;z-index:1;filter:saturate(1.05) contrast(1.03)}
+.ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#22d3ee,#a78bfa,#f0abfc,#22d3ee);animation:spin 6s linear infinite;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));filter:drop-shadow(0 0 8px rgba(34,211,238,.7))}
+.ring.r2{inset:-9px;opacity:.45;animation-duration:11s;animation-direction:reverse;background:conic-gradient(from 90deg,transparent 0 60%,#a78bfa 75%,transparent 90%)}
+.scan{position:absolute;inset:8%;border-radius:50%;z-index:2;background:linear-gradient(180deg,transparent 45%,rgba(34,211,238,.35) 50%,transparent 55%);background-size:100% 220%;animation:scan 3.2s ease-in-out infinite;mix-blend-mode:screen;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}} @keyframes scan{0%{background-position:0 -60%}100%{background-position:0 160%}}
+.pf h1{background:linear-gradient(90deg,#fff,#c7d2fe);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{color:#8b93a7;font-family:"JetBrains Mono",monospace;letter-spacing:.22em}
+.type{color:var(--a);font-family:"JetBrains Mono",monospace;font-weight:600;text-shadow:0 0 14px rgba(34,211,238,.55)} .type::before{content:"> ";color:var(--v)}
+.caret{background:var(--a);box-shadow:0 0 8px var(--a)}
+.pill{background:rgba(74,222,128,.08);color:#86efac;border:1px solid rgba(74,222,128,.25);font-family:"JetBrains Mono",monospace;font-weight:500} .pill i{background:#4ade80;box-shadow:0 0 8px #4ade80}
+.soc a{background:rgba(255,255,255,.04);border-color:var(--ln)} .soc svg{fill:#cbd5e1} .soc a:hover{border-color:var(--a);box-shadow:0 0 14px -2px rgba(34,211,238,.6)} .soc a:hover svg{fill:var(--a)}
+.btn{background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#05070d;font-weight:700;box-shadow:0 0 22px -4px rgba(34,211,238,.6)} .btn:hover{background:linear-gradient(90deg,#a78bfa,#22d3ee)}
+/* featured */
+.ft .im{border-right:1px solid var(--ln)} .ft p,.ab p,.nw li span{color:#aab2c5}
+.ft h2,.ab h3{color:#fff}
+.mx div{background:rgba(34,211,238,.06);border:1px solid rgba(34,211,238,.18)} .mx b{font-family:"JetBrains Mono",monospace;color:var(--a);text-shadow:0 0 12px rgba(34,211,238,.5)} .mx span{color:#8b93a7}
+/* experience */
+.xr:hover{background:rgba(34,211,238,.06)} .xt b{color:#e8ecf5} .xt small{color:var(--v)} .xd{color:#5b6479;font-family:"JetBrains Mono",monospace}
+.lg{box-shadow:0 0 0 1px rgba(255,255,255,.15),0 0 14px -4px currentColor;filter:saturate(1.3)}
+/* projects */
+.fl{background:rgba(255,255,255,.04);border:1px solid var(--ln)} .fl button{color:#8b93a7;font-family:"JetBrains Mono",monospace;text-transform:lowercase;font-weight:500} .fl button.on{background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#05070d;font-weight:700}
+.pt{background:rgba(255,255,255,.025);border-color:var(--ln)} .pt:hover{border-color:rgba(34,211,238,.5);box-shadow:0 0 22px -6px rgba(34,211,238,.45)}
+.pa{filter:invert(.92) hue-rotate(180deg) saturate(1.6) brightness(1.05)} .pc b{color:#e8ecf5}
+.st{font-family:"JetBrains Mono",monospace;font-weight:500;background:transparent!important;border:1px solid}
+.s-code{color:#4ade80!important;border-color:rgba(74,222,128,.4)!important} .s-wip{color:#fbbf24!important;border-color:rgba(251,191,36,.4)!important} .s-priv{color:#a5b4fc!important;border-color:rgba(165,180,252,.4)!important}
+/* skills */
+.ico img{background:rgba(255,255,255,.035);border-color:var(--ln);filter:brightness(0) invert(1) opacity(.82);box-shadow:none}
+.ico:hover img{filter:none;background:#fff;border-color:var(--a);box-shadow:0 0 18px -2px rgba(34,211,238,.7)}
+.tt{background:#0f172a;border:1px solid rgba(34,211,238,.4);color:var(--a);font-family:"JetBrains Mono",monospace}
+/* about / stats / now */
+.ab h3 u{text-decoration-color:var(--v)}
+.st4 div{border-color:var(--ln)} .st4 b{font-family:"JetBrains Mono",monospace;background:linear-gradient(90deg,#22d3ee,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 8px rgba(34,211,238,.35))} .st4 span{color:#8b93a7}
+.nw li em{color:var(--v);font-family:"JetBrains Mono",monospace;font-weight:500;text-transform:lowercase;letter-spacing:.04em} .nw a u{text-decoration-color:var(--a)}
+/* contact */
+.ct{background:linear-gradient(120deg,rgba(34,211,238,.9),rgba(167,139,250,.9));color:#05070d;border:0;box-shadow:0 0 40px -10px rgba(34,211,238,.6)} .ct::before,.ct::after{border-color:rgba(5,7,13,.5)}
+.ct a{background:rgba(5,7,13,.85);color:#e8ecf5} .ct a:hover{background:#fff;color:#05070d}
+/* modal */
+.mod{background:rgba(2,4,10,.7)} .mb{background:#0b1020;border:1px solid rgba(34,211,238,.3);box-shadow:0 0 60px -10px rgba(34,211,238,.35)} .mb h3{color:#fff} .mb p,.mb li{color:#aab2c5}
+.mb .tg{color:var(--a);font-family:"JetBrains Mono",monospace} .mb .ma svg{filter:invert(.92) hue-rotate(180deg) saturate(1.6)} .chip{background:rgba(255,255,255,.06);color:#cbd5e1}
+.mb .go{background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#05070d} .x{background:#0b1020;color:#fff;border:1px solid var(--ln)}
+.kv{margin:auto 0 0;display:flex;flex-direction:column;gap:.5vh;font-family:"JetBrains Mono",monospace;font-size:.85em;border-top:1px dashed var(--ln);padding-top:1vh}
+.kv div{display:flex;gap:10px} .kv dt{color:var(--v);width:44px;flex:none} .kv dt::after{content:":"} .kv dd{margin:0;color:#cbd5e1}
+
+/* review fixes */
+.h small,.xd{color:#7c859b!important}
+.ct{padding-left:clamp(20px,2.4vh,26px)} .ct h3{margin-top:.4vh}
+.ft:focus-visible,.pt:focus-visible,.xr:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (min-width:700px) and (max-width:1000px){
+ .bento{grid-template-columns:1fr 1fr;grid-template-areas:"pf ab" "pf st" "ft ft" "xp xp" "pj pj" "sk nw" "sk ct"}
+ .pg{grid-template-columns:repeat(3,1fr)}
 }
+@media (max-width:1000px),(max-height:620px){
+ .ft .im{height:220px;flex:none} .ft .im img{object-fit:cover} .ft .tx{gap:10px} .mx{margin-top:12px}
+}
+.pa{background:#fff!important} .pa svg > rect:first-child{opacity:.45}
+.mb .ma svg > rect:first-child{opacity:.45}
+.ct .more{display:flex;gap:14px;margin-top:.9vh;font-family:"JetBrains Mono",monospace;font-size:.82em} .ct .more a{background:none!important;color:#05070d!important;padding:0;text-decoration:underline;text-underline-offset:3px;font-weight:600} .ct .more a:hover{opacity:.7}
+.soc{gap:7px} .soc a img{width:45%;height:45%} .soc a:hover img{filter:drop-shadow(0 0 4px #22d3ee)}
+.pa:has(.real),.mb .ma:has(.real){filter:none!important;background:#0b1020!important}
+.real{width:100%;height:100%;object-fit:cover;display:block} .real.inv{filter:invert(.9) hue-rotate(180deg) saturate(1.2)}
+.mb .ma img.real{object-fit:cover;object-position:center}
 </style>
-<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div style="font-family: 'Inter Tight', sans-serif; color: #111111; background: #ffffff; min-height: 100vh; display: flex; flex-direction: column">
+<main class="bento">
 
-  <!-- NAV -->
-  <header class="nav" style="display: flex; justify-content: space-between; align-items: center; height: 72px; border-bottom: 1px solid #111; box-sizing: border-box; padding: 0 clamp(16px, 4.4vw, 56px)">
-    <a href="#top" style="display: flex; align-items: center; gap: 12px; text-transform: none; letter-spacing: 0; font-family: 'Inter Tight', sans-serif; font-size: 16px; font-weight: 500" aria-label="Sushma Niresh, home">
-      <svg aria-hidden="true" viewBox="0 0 32 32" style="width: 28px; height: 28px; flex: none"><rect x="0" y="0" width="16" height="16" fill="#111"/><path d="M16 16 A16 16 0 0 1 32 32 L16 32 Z" fill="#111"/><rect x="16.5" y="0.5" width="15" height="15" fill="none" stroke="#111"/><rect x="0.5" y="16.5" width="15" height="15" fill="none" stroke="#111"/></svg>
-      Sushma Niresh</a>
-    <nav class="links" style="display: flex; gap: clamp(16px, 2.5vw, 32px)">
-      <a class="keep" href="#work">Work</a><a href="#about">About</a><a href="#approach">Approach</a><a href="#industry">Industry</a><a class="keep" href="#hire">Contact</a>
-    </nav>
-  </header>
+ <section class="t pf">
+  
+  <div class="holo"><span class="ring"></span><span class="ring r2"></span><img src="img/sushma.jpg?v=5" alt="Sushma Niresh"><span class="scan"></span></div>
+  <h1>Sushma Niresh</h1>
+  <div class="role">AI Engineer · LLMs · RAG · Evals</div>
+  <div class="type"><span id="tw">I build LLM systems</span><span class="caret"></span></div>
+  <span class="pill"><i></i>Open to AI engineer roles · SF Bay Area</span>
+  <div class="soc">
+   <a href="https://www.linkedin.com/in/sushma-n" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v5.4h-4v-4.8c0-1.2 0-2.6-1.6-2.6s-1.9 1.3-1.9 2.5v4.9h-4z"/></svg></a>
+   <a href="https://github.com/Sushmaniresh" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.7.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+   <a href="https://sushmaniresh.substack.com" aria-label="Substack"><svg viewBox="0 0 24 24"><path d="M22.5 5.5H1.5V2.7h21zM1.5 8.4h21v2.8h-21zM22.5 13.9V24L12 18.1 1.5 24V13.9z"/></svg></a>
+   <a href="https://x.com/SushmaNiresh" aria-label="X"><img src="https://cdn.simpleicons.org/x/cbd5e1" alt=""></a><a href="https://leetcode.com/u/sushmaniresh" aria-label="LeetCode"><img src="https://cdn.simpleicons.org/leetcode/cbd5e1" alt=""></a><a href="https://www.kaggle.com/sushmaniresh" aria-label="Kaggle"><img src="https://cdn.simpleicons.org/kaggle/cbd5e1" alt=""></a><a href="mailto:sniresh@asu.edu" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7z"/></svg></a>
+  </div>
+  <a class="btn" href="Sushma_Niresh_Resume.pdf">Download resume</a>
+ </section>
 
-  <!-- HERO -->
-  <section id="top" class="wrap" style="padding-top: clamp(40px, 6vw, 72px); padding-bottom: clamp(40px, 6vw, 72px)">
-    <div class="g12" style="align-items: end; row-gap: 32px">
-      <div style="grid-column: 1 / 9; display: flex; flex-direction: column; gap: 28px; min-width: 0">
-        <div class="label" style="display: flex; gap: 16px 24px; flex-wrap: wrap"><span style="color: #111">AI / ML Engineer</span><span>Philadelphia, PA · Remote-friendly</span><span>Open to roles in 2026</span></div>
-        <h1 class="h1">I build models that survive production.</h1>
-        <p class="lede" style="max-width: 640px">An LLM pipeline that reads tariff law for a live product. A vision model that reads a medical sensor on a phone. A validation framework a bank's regulators signed off on. One habit underneath all of it: shipping things that still work when the data changes.</p>
-        <div style="display: flex; gap: 12px; flex-wrap: wrap">
-          <a class="btn solid" href="#work">See the work ↓</a>
-          <a class="btn" href="#hire">Say hello</a>
-        </div>
-      </div>
-      <div class="hero-art" style="grid-column: 9 / 13; justify-self: end; width: 100%; max-width: 320px">
-        <svg role="img" aria-label="Geometric composition on a grid with an ECG trace crossing it" viewBox="0 0 320 320" style="width: 100%; height: auto">
-          <g stroke="#111" stroke-opacity="0.12" fill="none"><path d="M80 0V320M160 0V320M240 0V320M0 80H320M0 160H320M0 240H320"/></g>
-          <rect x="0" y="0" width="80" height="80" fill="#111"/>
-          <path d="M80 80 A80 80 0 0 1 160 160 L80 160 Z" fill="#111"/>
-          <circle cx="280" cy="40" r="40" fill="#111"/>
-          <path d="M160 320 L240 240 L240 320 Z" fill="#111"/>
-          <rect x="240.5" y="160.5" width="79" height="79" fill="none" stroke="#111"/>
-          <path fill="none" stroke="#111" stroke-width="1.5" d="M0 200 H40 Q50 185 60 200 H90 L95 208 L102 150 L109 225 L114 200 H150 Q165 175 180 200 H320"/>
-          <g font-family="'JetBrains Mono',monospace" font-size="10" fill="#666"><text x="4" y="314">0</text><text x="300" y="314">1</text><text x="250" y="258">x</text></g>
-        </svg>
-      </div>
-    </div>
-    <div class="rule stats" style="margin-top: clamp(40px, 5vw, 64px); padding-top: 14px">
-      <div><div class="label">Records in production</div><div class="v">500K+ <span class="label">BigQuery · SCD2 versioning</span></div></div>
-      <div><div class="label">On-device accuracy</div><div class="v">99.3% <span class="label">pH and lactate, MobileNetV2</span></div></div>
-      <div><div class="label">Query latency</div><div class="v">40 s → 20 s <span class="label">live duty-rate product</span></div></div>
-      <div><div class="label">Data validated</div><div class="v">7 regions <span class="label">4-40 GB transfers, Citi</span></div></div>
-    </div>
-  </section>
+ <section class="t ft" data-i="0" tabindex="0">
+  <div class="im"><img src="img/eval-dashboard.jpg" alt="Dashboard comparing four retrieval settings"></div>
+  <div class="tx">
+   <div class="h">// featured_project <small>click for details</small></div>
+   <h2>Grading a RAG app with an LLM judge</h2>
+   <p>20 golden questions, 4 DeepEval metrics, scored against the exact retrieved chunks. A k-sweep picked k = 3 and caught a ranking miss and a judge false negative.</p>
+   <div class="mx"><div><b>0.914</b><span>correctness</span></div><div><b>1.00</b><span>faithfulness</span></div><div><b>4</b><span>k settings</span></div></div>
+  </div>
+ </section>
 
-  <!-- ASCII divider -->
-  <div class="wrap" aria-hidden="true" style="overflow: hidden; max-width: 100%"><pre class="mono" style="margin: 0; font-size: 11px; line-height: 1.2; letter-spacing: 0.1em; color: #111; white-space: nowrap">. . : : + + # # @ @ # # + + : : . . . . : : + + # # @ @ # # + + : : . . . . : : + + # # @ @ # # + + : : . . . . : : + + # # @ @ # # + + : : . . . . : : + + # # @ @ # # + + : : . . . . : : + + # # @ @ # # + + : : . .</pre></div>
+ <section class="t xp"><div class="h">// experience <small>click a role</small></div><div class="xl"><button class="xr" data-x="0"><span class="lg" style="background:#e8590c">HC</span><span class="xt"><b>Data Scientist (part-time)</b><small>Holiday Channel</small></span><span class="xd">Oct 2026 – now</span></button><button class="xr" data-x="1"><span class="lg" style="background:#3b5bdb">BL</span><span class="xt"><b>Research Assistant</b><small>Banerjee Lab · ASU–Mayo Clinic</small></span><span class="xd">Jan – Oct 2026</span></button><button class="xr" data-x="2"><span class="lg" style="background:linear-gradient(135deg,#64748b,#1e293b)">T</span><span class="xt"><b>AI Engineer Co-op</b><small>Tarifflo · YC-backed</small></span><span class="xd">May 2025 – Jan 2026</span></button><button class="xr" data-x="3"><span class="lg" style="background:#0b7285">M</span><span class="xt"><b>Intern → Associate SE</b><small>Maveric Systems · client Citi</small></span><span class="xd">Feb 2021 – Jul 2024</span></button><button class="xr" data-x="4"><span class="lg" style="background:#8c1d40">ASU</span><span class="xt"><b>M.S. Data Science</b><small>Arizona State University · GPA 3.73</small></span><span class="xd">Aug 2024 – May 2026</span></button></div></section>
 
-  <!-- ABOUT -->
-  <section id="about" class="wrap" style="padding-top: clamp(48px, 6vw, 72px); padding-bottom: clamp(48px, 6vw, 80px)">
-    <div class="g12" style="row-gap: 32px">
-      <div class="label" style="grid-column: 1 / 3">01 · About</div>
-      <div class="about" style="grid-column: 3 / 10; min-width: 0">
-        <h2 class="h2" style="margin-bottom: 24px">I came to machine learning through signals.</h2>
-        <p>An electronics degree in Mysuru taught me to think in filters and sampling rates. Three and a half years with Citi, through Maveric Systems, taught me what production actually means: regulatory data migrations where a wrong row is a finding, stakeholders who need an answer by morning, and a validation framework that has to run itself overnight.</p>
-        <p>The master's at Arizona State pulled those threads together. Biomedical signal processing, speech, generative AI, and two jobs that put it to work. At Tarifflo I proposed and built the Gemini pipeline behind a live duty-rate product, from retrieval to regression tests. At the Banerjee Lab with Mayo Clinic I trained the vision model inside an at-home kidney-injury test, then went back to the data when the real world disagreed with the test set.</p>
-        <p>What ties it together is a taste for the unglamorous half: the schema, the regression test, the data-quality gate, the Grad-CAM check. That is where a model earns its accuracy number, and where it keeps it six months later.</p>
-      </div>
-      <div style="grid-column: 10 / 13; display: flex; flex-direction: column; gap: 4px; width: 100%">
-        <div class="fact"><span class="label">Education</span>M.S. Data Science, Analytics &amp; Engineering, Arizona State University, 2026<br><span style="color: #666">B.E. Electronics &amp; Communication, SJCE Mysuru, 2021</span></div>
-        <div class="fact"><span class="label">Focus</span>LLM pipelines &amp; structured outputs · computer vision · on-device inference · model evaluation</div>
-        <div class="fact"><span class="label">Tools</span>PyTorch · Hugging Face · Vertex AI (Gemini) · BigQuery · FAISS · FastAPI · Docker · Jenkins</div>
-        <div class="fact"><span class="label">Certifications</span>NLP &amp; ML Specializations (DeepLearning.AI) · Intro to Generative AI (Google Cloud)</div>
-      </div>
-    </div>
-  </section>
+ <section class="t pj">
+  <div class="h">// projects <span class="fl" id="fl"><button class="on" data-f="all">All</button><button data-f="llm">LLM &amp; RAG</button><button data-f="ml">ML &amp; Health</button></span></div>
+  <div class="pg" id="pg"><button class="pt" data-i="1" data-c="llm"><div class="pa"><svg viewBox="0 0 400 220"><rect width="400" height="220" fill="#e7f3f8"/><g font-family="JetBrains Mono,monospace" font-size="11" text-anchor="middle"><rect x="18" y="90" width="80" height="40" rx="8" fill="#fff" stroke="#2b7a99"/><text x="58" y="114">S3 docs</text><rect x="116" y="90" width="80" height="40" rx="8" fill="#fff" stroke="#2b7a99"/><text x="156" y="114">Pinecone</text><rect x="214" y="90" width="84" height="40" rx="8" fill="#2b7a99"/><text x="256" y="114" fill="#fff">LangGraph</text><rect x="316" y="90" width="66" height="40" rx="8" fill="#fff" stroke="#2b7a99"/><text x="349" y="114">Nova</text><text x="256" y="58" fill="#e2483a">guardrails · human review</text><text x="256" y="172" fill="#555">Postgres memory + audit</text></g><g stroke="#2b7a99" stroke-width="1.5" fill="none"><path d="M98 110H116M196 110H214M298 110H316"/><path d="M256 64V90M256 130V158" stroke-dasharray="3 3"/></g></svg></div><div class="pc"><b>Document Q&amp;A on AWS Bedrock</b><i class="st s-wip">In progress</i></div></button><button class="pt" data-i="2" data-c="llm"><div class="pa"><svg viewBox="0 0 400 220"><rect width="400" height="220" fill="#f3efff"/><rect x="28" y="62" width="86" height="86" rx="10" fill="#fff" stroke="#6d4fd8"/><path d="M44 132l22-30 16 20 12-14 16 24z" fill="#c9bcf7"/><circle cx="92" cy="84" r="8" fill="#c9bcf7"/><g fill="none" stroke="#6d4fd8" stroke-width="1.5"><path d="M118 105H150M258 105H286"/><path d="M144 100l6 5-6 5M280 100l6 5-6 5"/></g><rect x="152" y="80" width="104" height="50" rx="8" fill="#fff" stroke="#6d4fd8"/><text x="204" y="102" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11">BLIP caption</text><text x="204" y="119" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11">+ GPT-4</text><rect x="288" y="84" width="92" height="42" rx="8" fill="#6d4fd8"/><text x="334" y="110" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#fff">6109.10.00</text><text x="334" y="150" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#6d4fd8">10-digit HTS code</text></svg></div><div class="pc"><b>Tariff codes from a product photo</b><i class="st s-code">Code</i></div></button><button class="pt" data-i="3" data-c="llm"><div class="pa"><svg viewBox="0 0 400 220"><rect width="400" height="220" fill="#fff6e5"/><g font-family="JetBrains Mono,monospace" font-size="11" text-anchor="middle" fill="#7a4a00"><text x="65" y="200">regular</text><text x="155" y="200">meta</text><text x="245" y="200">late</text><text x="335" y="200">contextual</text></g><g fill="#f5a623"><rect x="40" y="40" width="50" height="16" rx="3"/><rect x="40" y="62" width="50" height="16" rx="3"/><rect x="40" y="84" width="50" height="16" rx="3"/><rect x="40" y="106" width="50" height="16" rx="3"/><rect x="40" y="128" width="50" height="16" rx="3"/><rect x="130" y="40" width="50" height="30" rx="3"/><rect x="130" y="76" width="50" height="40" rx="3"/><rect x="130" y="122" width="50" height="22" rx="3"/><rect x="220" y="40" width="50" height="104" rx="3" opacity=".5"/><rect x="220" y="66" width="50" height="10" rx="2" fill="#ff6b5b"/><rect x="220" y="102" width="50" height="10" rx="2" fill="#ff6b5b"/><rect x="310" y="40" width="50" height="22" rx="3"/><rect x="310" y="68" width="50" height="22" rx="3"/><rect x="310" y="96" width="50" height="22" rx="3"/><rect x="310" y="124" width="50" height="22" rx="3"/></g></svg></div><div class="pc"><b>Four chunking strategies, side by side</b><i class="st s-priv">Ask me</i></div></button><button class="pt" data-i="4" data-c="llm"><div class="pa"><svg viewBox="0 0 400 220"><rect width="400" height="220" fill="#eef7ee"/><rect x="40" y="40" width="96" height="130" rx="6" fill="#fff" stroke="#2f855a"/><g fill="#cfe8d5"><rect x="54" y="58" width="68" height="6"/><rect x="54" y="72" width="60" height="6"/><rect x="54" y="86" width="68" height="6"/><rect x="54" y="100" width="48" height="6"/><rect x="54" y="114" width="64" height="6"/><rect x="54" y="128" width="56" height="6"/></g><path d="M150 105H196" stroke="#2f855a" stroke-width="1.5"/><path d="M190 100l6 5-6 5" fill="none" stroke="#2f855a" stroke-width="1.5"/><g font-family="JetBrains Mono,monospace" font-size="11" fill="#1f5135"><rect x="206" y="40" width="160" height="28" rx="6" fill="#fff" stroke="#2f855a"/><text x="218" y="58">Objectives</text><rect x="206" y="74" width="160" height="28" rx="6" fill="#fff" stroke="#2f855a"/><text x="218" y="92">Methodology</text><rect x="206" y="108" width="160" height="28" rx="6" fill="#fff" stroke="#2f855a"/><text x="218" y="126">Key findings</text><rect x="206" y="142" width="160" height="28" rx="6" fill="#2f855a"/><text x="218" y="160" fill="#fff">Conclusions</text></g></svg></div><div class="pc"><b>Research paper → structured summary</b><i class="st s-code">Code</i></div></button><button class="pt" data-i="5" data-c="llm"><div class="pa"><svg viewBox="0 0 400 220"><rect width="400" height="220" fill="#fdf0f6"/><rect x="40" y="40" width="190" height="140" rx="10" fill="#fff" stroke="#c2255c"/><path d="M40 70H230" stroke="#c2255c"/><g fill="#fcc2d7"><rect x="54" y="82" width="40" height="18" rx="4"/><rect x="104" y="82" width="62" height="18" rx="4" fill="#c2255c"/><rect x="54" y="110" width="76" height="18" rx="4"/><rect x="140" y="110" width="40" height="18" rx="4"/><rect x="54" y="138" width="52" height="18" rx="4" fill="#c2255c"/><rect x="116" y="138" width="60" height="18" rx="4"/></g><g font-family="JetBrains Mono,monospace" font-size="11" fill="#a61e4d"><text x="252" y="76">schedule</text><text x="252" y="102">professors</text><text x="252" y="128">productivity</text><text x="252" y="154">mood check-in</text></g><g fill="#c2255c"><circle cx="244" cy="72" r="3"/><circle cx="244" cy="98" r="3"/><circle cx="244" cy="124" r="3"/><circle cx="244" cy="150" r="3"/></g></svg></div><div class="pc"><b>A student assistant agent</b><i class="st s-code">Code</i></div></button><button class="pt" data-i="6" data-c="ml"><div class="pa"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="#f1f3f5"/><rect x="40" y="26" width="120" height="148" rx="8" fill="#343a40"/><ellipse cx="78" cy="96" rx="22" ry="44" fill="#868e96"/><ellipse cx="122" cy="96" rx="22" ry="44" fill="#868e96"/><g font-family="JetBrains Mono,monospace" font-size="10.5" fill="#343a40"><text x="190" y="44">14 findings</text></g><g fill="#ced4da"><rect x="190" y="56" width="150" height="9" rx="2"/><rect x="190" y="72" width="110" height="9" rx="2"/><rect x="190" y="88" width="130" height="9" rx="2" fill="#ff6b5b"/><rect x="190" y="104" width="80" height="9" rx="2"/><rect x="190" y="120" width="140" height="9" rx="2"/><rect x="190" y="136" width="96" height="9" rx="2"/></g><text x="190" y="170" font-family="JetBrains Mono,monospace" font-size="10.5" fill="#343a40">44K studies · 0.71 micro-F1</text></svg></div><div class="pc"><b>Chest X-ray findings + report generation</b><i class="st s-priv">Ask me</i></div></button><button class="pt" data-i="7" data-c="ml"><div class="pa"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="#fff0f0"/><circle cx="120" cy="100" r="64" fill="#f08c6c"/><circle cx="120" cy="100" r="64" fill="url(#rg)"/><defs><radialGradient id="rg"><stop offset="0" stop-color="#ffd8a8"/><stop offset="1" stop-color="#d9480f" stop-opacity=".6"/></radialGradient></defs><circle cx="146" cy="92" r="10" fill="#fff3bf"/><path d="M120 100c-30-20-40-30-50-34M120 100c20-30 30-36 42-40M120 100c-24 24-30 36-34 46M120 100c26 18 36 30 40 40" stroke="#a61e4d" stroke-width="1.5" fill="none"/><g font-family="JetBrains Mono,monospace" font-size="11" fill="#a61e4d"><text x="230" y="66">grade 0 → 4</text><text x="230" y="96">QWK 0.903</text><text x="230" y="126">ConvNeXt baseline</text></g></svg></div><div class="pc"><b>Diabetic retinopathy grading</b><i class="st s-code">Complete</i></div></button><button class="pt" data-i="8" data-c="ml"><div class="pa"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="#fdecef"/><path fill="none" stroke="#d6336c" stroke-width="2" stroke-linejoin="round" d="M0 110 H40 Q50 98 60 110 H90 L95 116 L102 40 L109 128 L114 110 H150 Q166 86 182 110 H230 Q240 98 250 110 H280 L285 116 L292 40 L299 128 L304 110 H340 Q356 86 372 110 H400"/><text x="16" y="186" font-family="JetBrains Mono,monospace" font-size="10.5" fill="#a61e4d">MIT-BIH · 1D-CNN · BiLSTM</text></svg></div><div class="pc"><b>ECG arrhythmia, beat by beat</b><i class="st s-code">Code</i></div></button><button class="pt" data-i="9" data-c="ml"><div class="pa"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="#eef0ff"/><g fill="#5b5bd6"><rect x="40" y="95" width="10" height="20" rx="3"/><rect x="58" y="80" width="10" height="50" rx="3"/><rect x="76" y="60" width="10" height="90" rx="3"/><rect x="94" y="75" width="10" height="60" rx="3"/><rect x="112" y="50" width="10" height="110" rx="3"/><rect x="130" y="70" width="10" height="70" rx="3"/><rect x="148" y="88" width="10" height="34" rx="3"/><rect x="166" y="98" width="10" height="14" rx="3"/></g><circle cx="290" cy="105" r="46" fill="none" stroke="#5b5bd6" stroke-width="2"/><text x="290" y="101" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="20" font-weight="700" fill="#5b5bd6">377</text><text x="290" y="121" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#5b5bd6">params</text></svg></div><div class="pc"><b>A wake word in 377 parameters</b><i class="st s-code">Code</i></div></button><button class="pt" data-i="10" data-c="ml"><div class="pa"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="#e6fcf5"/><g fill="none" stroke="#0ca678" stroke-width="1.6"><path d="M20 45h40l6-12 5 20 4-14 5 10h40l5-18 4 26 5-12 4 8h60"/><path d="M20 80h50l6-8 5 14 4-10 5 6h40l5-14 4 20 5-8 4 6h50"/><path d="M20 115h30l6-18 5 26 4-14 5 10h50l5-10 4 14 5-8 4 6h60"/><path d="M20 150h60l6-10 5 16 4-10 5 6h30l5-20 4 28 5-10 4 6h50"/></g><g fill="#0ca678"><circle cx="320" cy="75" r="5"/><circle cx="340" cy="65" r="5"/><circle cx="332" cy="91" r="5"/><circle cx="360" cy="125" r="5" fill="#ff6b5b"/><circle cx="376" cy="139" r="5" fill="#ff6b5b"/></g></svg></div><div class="pc"><b>Can a forearm be a password?</b><i class="st s-code">Code</i></div></button><button class="pt" data-i="11" data-c="ml"><div class="pa"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="#fff9db"/><g fill="#f08c00"><circle cx="150" cy="60" r="4"/><circle cx="170" cy="60" r="7"/><circle cx="190" cy="60" r="9"/><circle cx="210" cy="60" r="6"/><circle cx="140" cy="88" r="5"/><circle cx="162" cy="88" r="10"/><circle cx="186" cy="88" r="13"/><circle cx="210" cy="88" r="10"/><circle cx="232" cy="88" r="5"/><circle cx="150" cy="118" r="6"/><circle cx="172" cy="118" r="9"/><circle cx="196" cy="118" r="8"/><circle cx="218" cy="118" r="5"/><circle cx="170" cy="144" r="3"/><circle cx="190" cy="144" r="4"/><circle cx="320" cy="140" r="9" fill="#ff6b5b"/></g><text x="306" y="170" font-family="JetBrains Mono,monospace" font-size="10.5" fill="#a15c00">JFK</text><text x="16" y="188" font-family="JetBrains Mono,monospace" font-size="10.5" fill="#a15c00">2.96M trips · KDE hotspots</text></svg></div><div class="pc"><b>Where New York hails a cab</b><i class="st s-code">Code</i></div></button><button class="pt" data-i="12" data-c="ml"><div class="pa"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="#f8f0fc"/><g font-family="JetBrains Mono,monospace" font-size="26" font-weight="700" fill="#9c36b5" text-anchor="middle"><text x="140" y="70">0</text><text x="190" y="70">1</text><text x="240" y="70">2</text><text x="290" y="70">3</text><text x="140" y="120" opacity=".7">4</text><text x="190" y="120" opacity=".7">5</text><text x="240" y="120" opacity=".7">6</text><text x="290" y="120" opacity=".7">7</text></g><rect x="30" y="60" width="64" height="30" rx="6" fill="#9c36b5"/><text x="62" y="80" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#fff">label →</text><text x="16" y="186" font-family="JetBrains Mono,monospace" font-size="10.5" fill="#862e9c">conditional GAN · controllability</text></svg></div><div class="pc"><b>Label-conditioned robot vision</b><i class="st s-code">Code</i></div></button></div>
+ </section>
 
-  <!-- APPROACH / CONCEPTS -->
-  <section id="approach" class="wrap" style="padding-bottom: clamp(48px, 6vw, 80px)">
-    <div class="g12" style="margin-bottom: 36px; align-items: baseline">
-      <div class="label" style="grid-column: 1 / 3">02 · How I work</div>
-      <h2 class="h2" style="grid-column: 3 / 11">Four rules I carry from project to project.</h2>
-    </div>
-    <div class="g12" style="row-gap: 32px">
-      <div class="concept">
-        <svg aria-hidden="true" viewBox="0 0 200 80"><g fill="none" stroke="#111" stroke-width="1.25"><rect x="0.5" y="20.5" width="50" height="36"/><rect x="75.5" y="20.5" width="50" height="36"/><rect x="150.5" y="20.5" width="49" height="36"/><path d="M51 38H75M126 38H150M70 34l5 4-5 4M145 34l5 4-5 4"/><path d="M100 20V6H175V20" stroke-dasharray="3 3"/></g></svg>
-        <h3>The schema is the contract.</h3>
-        <p>LLM output goes into a live product only as schema-constrained JSON. Pydantic models, structured outputs, and regression tests built from real failure modes: truncation, dropped delimiters, hallucinated codes.</p>
-      </div>
-      <div class="concept">
-        <svg aria-hidden="true" viewBox="0 0 200 80"><path fill="none" stroke="#111" stroke-width="1.5" d="M0 50H30Q38 38 46 50H70L74 56L80 10L86 66L90 50H120Q135 30 150 50H200"/><g fill="#111"><rect x="0" y="70" width="200" height="2"/><rect x="0" y="75" width="120" height="2" fill-opacity=".5"/></g></svg>
-        <h3>Measure what matters.</h3>
-        <p>On imbalanced medical data, accuracy lies. I select on macro-F1 and AUC-PR, then check saliency maps and Grad-CAM++ to confirm the model is looking at the physiology, not the noise.</p>
-      </div>
-      <div class="concept">
-        <svg aria-hidden="true" viewBox="0 0 200 80"><g fill="none" stroke="#111" stroke-width="1.25" stroke-linejoin="round"><path d="M60 45L100 25L140 45L100 65Z"/><path d="M60 45V55L100 75L140 55V45"/><path d="M100 65V75"/><path d="M80 45L100 35L120 45L100 55Z"/><path d="M100 25V8H150"/></g><circle cx="150" cy="8" r="2" fill="#111"/></svg>
-        <h3>Small models, real devices.</h3>
-        <p>A 377-parameter CNN that hears a wake word offline. A MobileNetV2 fine-tuned for on-device iOS inference. The constraint is the brief, not the obstacle.</p>
-      </div>
-      <div class="concept">
-        <svg aria-hidden="true" viewBox="0 0 200 80"><g fill="#111"><circle cx="40" cy="40" r="2"/><circle cx="60" cy="40" r="3.5"/><circle cx="80" cy="40" r="5.5"/><circle cx="100" cy="40" r="7.5"/><circle cx="120" cy="40" r="5.5"/><circle cx="140" cy="40" r="3.5"/><circle cx="160" cy="40" r="2"/><circle cx="60" cy="20" r="1.5"/><circle cx="80" cy="20" r="3"/><circle cx="100" cy="20" r="4.5"/><circle cx="120" cy="20" r="3"/><circle cx="140" cy="20" r="1.5"/><circle cx="60" cy="60" r="1.5"/><circle cx="80" cy="60" r="3"/><circle cx="100" cy="60" r="4.5"/><circle cx="120" cy="60" r="3"/><circle cx="140" cy="60" r="1.5"/></g></svg>
-        <h3>Find the data bug first.</h3>
-        <p>When a 99% model underperformed in the real world, the answer was collector bias in the dataset, not the architecture. Retraining on multi-collector data fixed it. The model is rarely the problem; the pipeline usually is.</p>
-      </div>
-    </div>
-  </section>
+ <section class="t sk"><div class="h">// toolbox <small>hover a logo</small></div><div class="ic"><div class="ico" title="Python"><img src="https://cdn.simpleicons.org/python" alt="Python" loading="lazy"><span class="tt">Python</span></div><div class="ico" title="PyTorch"><img src="https://cdn.simpleicons.org/pytorch" alt="PyTorch" loading="lazy"><span class="tt">PyTorch</span></div><div class="ico" title="TensorFlow"><img src="https://cdn.simpleicons.org/tensorflow" alt="TensorFlow" loading="lazy"><span class="tt">TensorFlow</span></div><div class="ico" title="scikit-learn"><img src="https://cdn.simpleicons.org/scikitlearn" alt="scikit-learn" loading="lazy"><span class="tt">scikit-learn</span></div><div class="ico" title="pandas"><img src="https://cdn.simpleicons.org/pandas" alt="pandas" loading="lazy"><span class="tt">pandas</span></div><div class="ico" title="NumPy"><img src="https://cdn.simpleicons.org/numpy" alt="NumPy" loading="lazy"><span class="tt">NumPy</span></div><div class="ico" title="OpenAI"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/openai.svg" alt="OpenAI" loading="lazy"><span class="tt">OpenAI</span></div><div class="ico" title="Anthropic"><img src="https://cdn.simpleicons.org/anthropic" alt="Anthropic" loading="lazy"><span class="tt">Anthropic</span></div><div class="ico" title="Gemini"><img src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" loading="lazy"><span class="tt">Gemini</span></div><div class="ico" title="LangChain"><img src="https://cdn.simpleicons.org/langchain" alt="LangChain" loading="lazy"><span class="tt">LangChain</span></div><div class="ico" title="Hugging Face"><img src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" loading="lazy"><span class="tt">Hugging Face</span></div><div class="ico" title="Pydantic"><img src="https://cdn.simpleicons.org/pydantic" alt="Pydantic" loading="lazy"><span class="tt">Pydantic</span></div><div class="ico" title="FastAPI"><img src="https://cdn.simpleicons.org/fastapi" alt="FastAPI" loading="lazy"><span class="tt">FastAPI</span></div><div class="ico" title="Streamlit"><img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" loading="lazy"><span class="tt">Streamlit</span></div><div class="ico" title="BigQuery"><img src="https://cdn.simpleicons.org/googlebigquery" alt="BigQuery" loading="lazy"><span class="tt">BigQuery</span></div><div class="ico" title="Google Cloud"><img src="https://cdn.simpleicons.org/googlecloud" alt="Google Cloud" loading="lazy"><span class="tt">Google Cloud</span></div><div class="ico" title="AWS"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/amazonaws.svg" alt="AWS" loading="lazy"><span class="tt">AWS</span></div><div class="ico" title="PostgreSQL"><img src="https://cdn.simpleicons.org/postgresql" alt="PostgreSQL" loading="lazy"><span class="tt">PostgreSQL</span></div><div class="ico" title="Apache Spark"><img src="https://cdn.simpleicons.org/apachespark" alt="Apache Spark" loading="lazy"><span class="tt">Apache Spark</span></div><div class="ico" title="Docker"><img src="https://cdn.simpleicons.org/docker" alt="Docker" loading="lazy"><span class="tt">Docker</span></div><div class="ico" title="Git"><img src="https://cdn.simpleicons.org/git" alt="Git" loading="lazy"><span class="tt">Git</span></div><div class="ico" title="Jenkins"><img src="https://cdn.simpleicons.org/jenkins" alt="Jenkins" loading="lazy"><span class="tt">Jenkins</span></div><div class="ico" title="Jupyter"><img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" loading="lazy"><span class="tt">Jupyter</span></div><div class="ico" title="GitHub"><img src="https://cdn.simpleicons.org/github" alt="GitHub" loading="lazy"><span class="tt">GitHub</span></div></div></section>
 
-  <!-- WORK -->
-  <section id="work" class="wrap" style="padding-bottom: clamp(48px, 6vw, 80px)">
-    <div class="g12" style="margin-bottom: 36px; align-items: baseline">
-      <div class="label" style="grid-column: 1 / 3">03 · Open source</div>
-      <h2 class="h2" style="grid-column: 3 / 11">Case studies, with the code.</h2>
-      <div class="label" style="grid-column: 11 / 13; text-align: right"><a href="https://github.com/Sushmaniresh" target="_blank" rel="noopener">github.com/Sushmaniresh ↗</a></div>
-    </div>
-    <div class="cards">
+ <section class="t ab"><div class="h">// about</div>
+  <h3>A <u>little</u> background</h3>
+  <p>5 years across software, data and applied AI. Data validation for Citi at Maveric, an M.S. in Data Science at ASU, then a production LLM pipeline and its evals at a YC-backed startup. Now I build RAG apps and test them with golden sets and LLM judges.</p>
+  <dl class="kv"><div><dt>focus</dt><dd>RAG · LLM evals · structured outputs</dd></div><div><dt>stack</dt><dd>Python · LangChain · Bedrock · Vertex AI</dd></div><div><dt>edu</dt><dd>M.S. Data Science, ASU · B.E. ECE</dd></div></dl>
+ </section>
 
-      <a class="card" href="ecg.html">
-        <div class="art">
-          <svg aria-hidden="true" viewBox="0 0 520 200"><g stroke="#111" stroke-opacity=".12" fill="none"><path d="M0 50H520M0 100H520M0 150H520M130 0V200M260 0V200M390 0V200"/></g><path fill="none" stroke="#111" stroke-width="1.75" stroke-linejoin="round" d="M0 110 H60 Q72 95 84 110 H120 L126 118 L134 30 L142 135 L148 110 H190 Q210 80 230 110 H300 Q312 95 324 110 H360 L366 118 L374 30 L382 135 L388 110 H430 Q450 80 470 110 H520"/><g font-family="'JetBrains Mono',monospace" font-size="10" fill="#666"><text x="128" y="22">R</text><text x="368" y="22">R</text><text x="8" y="190">MIT-BIH · 360 Hz · lead II</text></g></svg>
-        </div>
-        <div class="body"><div class="label">01 · Biomedical ML · Python, TensorFlow, XGBoost</div><h3>ECG arrhythmia, beat by beat</h3><p>Filtering → HRV → five classical models → 1D-CNN and BiLSTM, selected on macro-F1, explained with saliency maps.</p></div>
-      </a>
+ <section class="t st4">
+  <div><b>5 yrs</b><span>in software &amp; AI</span></div>
+  <div><b>500K+</b><span>records in production</span></div>
+  <div><b>50%</b><span>faster queries</span></div>
+  <div><b>99.3%</b><span>on-device accuracy</span></div>
+ </section>
 
-      <a class="card" href="wake-word.html">
-        <div class="art">
-          <svg aria-hidden="true" viewBox="0 0 520 200"><g fill="none" stroke="#111" stroke-width="1.25" stroke-linejoin="round"><path d="M180 110L260 70L340 110L260 150Z"/><path d="M180 110V124L260 164L340 124V110"/><path d="M260 150V164"/><path d="M220 110L260 90L300 110L260 130Z"/><path d="M260 70V40H330"/><path d="M160 120H120M160 130H120M160 140H120M360 120H400M360 130H400M360 140H400"/></g><circle cx="330" cy="40" r="2.5" fill="#111"/><g fill="#111"><rect x="20" y="60" width="90" height="2"/><rect x="20" y="68" width="60" height="2" fill-opacity=".6"/><rect x="20" y="76" width="75" height="2" fill-opacity=".35"/><rect x="20" y="84" width="40" height="2" fill-opacity=".2"/></g><g font-family="'JetBrains Mono',monospace" font-size="10" fill="#666"><text x="336" y="36">377 params</text><text x="20" y="190">1 s window · 0.2 s stride · 16 kHz</text></g></svg>
-        </div>
-        <div class="body"><div class="label">02 · Speech · PyTorch, Keras</div><h3>A wake word in 377 parameters</h3><p>Offline, real-time detection from log-mel spectrograms. CNN vs RepCNN vs CRNN, with an honest note on what 100% validation accuracy does and doesn't mean.</p></div>
-      </a>
+ <section class="t nw"><div class="h">// now <small class="live"><i></i>live</small></div><ul>
+  <li><em>Building</em><span>Production RAG on AWS Bedrock, graded by my eval harness</span></li>
+  <li><em>Learning</em><span>RAG Bootcamp · AWS AI Practitioner</span></li>
+  <li><em>Writing</em><span><a href="https://sushmaniresh.substack.com"><u>Substack</u></a> · <a href="https://sushmaniresh.github.io/amazon-sde-experience"><u>Amazon SDE interview</u></a></span></li>
+ </ul></section>
 
-      <a class="card" href="nyc-taxi.html">
-        <div class="art">
-          <svg aria-hidden="true" viewBox="0 0 520 200"><g fill="#111">
-            <circle cx="200" cy="30" r="1.5"/><circle cx="220" cy="30" r="2.5"/><circle cx="240" cy="30" r="3.5"/><circle cx="260" cy="30" r="2.5"/><circle cx="280" cy="30" r="1.5"/>
-            <circle cx="190" cy="55" r="2"/><circle cx="210" cy="55" r="4"/><circle cx="230" cy="55" r="6"/><circle cx="250" cy="55" r="7"/><circle cx="270" cy="55" r="5"/><circle cx="290" cy="55" r="3"/>
-            <circle cx="180" cy="80" r="2.5"/><circle cx="200" cy="80" r="5"/><circle cx="220" cy="80" r="8"/><circle cx="240" cy="80" r="9"/><circle cx="260" cy="80" r="8"/><circle cx="280" cy="80" r="5"/><circle cx="300" cy="80" r="2.5"/>
-            <circle cx="170" cy="105" r="2"/><circle cx="190" cy="105" r="4"/><circle cx="210" cy="105" r="6.5"/><circle cx="230" cy="105" r="8"/><circle cx="250" cy="105" r="6.5"/><circle cx="270" cy="105" r="4"/><circle cx="290" cy="105" r="2"/>
-            <circle cx="160" cy="130" r="1.5"/><circle cx="180" cy="130" r="2.5"/><circle cx="200" cy="130" r="4"/><circle cx="220" cy="130" r="5"/><circle cx="240" cy="130" r="4"/><circle cx="260" cy="130" r="2.5"/>
-            <circle cx="170" cy="155" r="1"/><circle cx="190" cy="155" r="2"/><circle cx="210" cy="155" r="2.5"/><circle cx="230" cy="155" r="2"/>
-            <circle cx="420" cy="140" r="6"/><circle cx="440" cy="140" r="3"/><circle cx="400" cy="140" r="3"/><circle cx="420" cy="120" r="3"/><circle cx="420" cy="160" r="3"/>
-          </g><g font-family="'JetBrains Mono',monospace" font-size="10" fill="#666"><text x="404" y="182">JFK</text><text x="20" y="190">2.96M trips · Jan 2024 · KDE</text></g></svg>
-        </div>
-        <div class="body"><div class="label">03 · Spatial statistics · pandas, Folium, ANOVA</div><h3>Where New York hails a cab</h3><p>2.96 million trips. Zone rankings, origin-destination routes, KDE hotspots and a two-way ANOVA that says hour × day matters (F = 1915, p &lt; .001).</p></div>
-      </a>
+ <section class="t ct"><h3>Let's work together.</h3><p>Open to AI engineer roles in LLMs, RAG and evals.</p>
+  <div class="row"><a href="mailto:sniresh@asu.edu">Email me</a><a href="https://www.linkedin.com/in/sushma-n">LinkedIn</a><a href="https://github.com/Sushmaniresh">GitHub</a></div></section>
+</main>
 
-      <a class="card" href="emg.html">
-        <div class="art">
-          <svg aria-hidden="true" viewBox="0 0 520 200"><g fill="none" stroke="#111" stroke-width="1.25"><path d="M20 40h40l6-12 5 20 4-14 5 10h30l5-18 4 26 5-12 4 8h40l6-16 5 24 4-10 5 6h60"/><path d="M20 70h50l6-8 5 14 4-10 5 6h40l5-14 4 20 5-8 4 6h50l6-12 5 16 4-8 5 6h40"/><path d="M20 100h30l6-18 5 26 4-14 5 10h50l5-10 4 14 5-8 4 6h60l6-20 5 28 4-10 5 6h40"/><path d="M20 130h60l6-10 5 16 4-10 5 6h30l5-20 4 28 5-10 4 6h50l6-12 5 18 4-8 5 6h40"/><path d="M20 160h40l6-14 5 22 4-12 5 8h60l5-12 4 16 5-8 4 6h40l6-18 5 26 4-10 5 6h50"/></g><g fill="#111"><circle cx="420" cy="60" r="3"/><circle cx="440" cy="52" r="3"/><circle cx="432" cy="74" r="3"/><circle cx="470" cy="120" r="3"/><circle cx="486" cy="134" r="3"/><circle cx="462" cy="140" r="3"/></g><g font-family="'JetBrains Mono',monospace" font-size="10" fill="#666"><text x="20" y="190">GRABMyo · 43 subjects · 32 ch · 2048 Hz</text><text x="420" y="182">PCA</text></g></svg>
-        </div>
-        <div class="body"><div class="label">04 · Biometrics · scikit-learn, PyTorch</div><h3>Can a forearm be a password?</h3><p>Surface EMG from 43 people. Time-domain features and a Random Forest reach 76% identification; the write-up says plainly why that is not yet authentication.</p></div>
-      </a>
-    </div>
-  </section>
+<div class="mod" id="mod"><div class="mb" style="position:relative"><button class="x" id="x" aria-label="Close">×</button><div class="ma" id="ma"></div><div class="mc" id="mc"></div></div></div>
 
-  <!-- INDUSTRY / NDA -->
-  <section id="industry" style="background: #111; color: #fff; padding: clamp(48px, 6vw, 80px) 0">
-    <div class="wrap">
-      <div class="g12" style="margin-bottom: 36px; align-items: baseline">
-        <div class="label" style="grid-column: 1 / 3; color: #aaa">04 · Industry</div>
-        <h2 class="h2" style="grid-column: 3 / 11">The work I can't open-source.</h2>
-        <div class="label" style="grid-column: 11 / 13; text-align: right; color: #aaa">Under NDA · happy to walk through it live</div>
-      </div>
-      <div class="scroll" style="margin-bottom: 8px">
-      <svg role="img" aria-label="Schematic of the Tarifflo pipeline: tariff legal text, retrieval of one code's subchapter and history, Gemini on Vertex AI, schema-constrained JSON, evaluation layer, BigQuery" viewBox="0 0 1168 120">
-        <g fill="none" stroke="#fff" stroke-width="1.25"><rect x="0.5" y="30.5" width="180" height="60"/><rect x="250.5" y="30.5" width="200" height="60"/><rect x="520.5" y="30.5" width="180" height="60"/><rect x="770.5" y="30.5" width="200" height="60"/><rect x="1040.5" y="30.5" width="127" height="60"/><path d="M181 60H250M451 60H520M701 60H770M971 60H1040"/><path d="M244 56l6 4-6 4M514 56l6 4-6 4M764 56l6 4-6 4M1034 56l6 4-6 4"/><path d="M350 30V10H610V30" stroke-dasharray="3 4"/></g>
-        <g font-family="'JetBrains Mono',monospace" font-size="11" fill="#fff"><text x="12" y="56">Tariff legal text</text><text x="12" y="74" fill="#aaa">23 revisions</text><text x="262" y="56">Retrieval</text><text x="262" y="74" fill="#aaa">one code's subchapter + history</text><text x="532" y="56">Gemini · Vertex AI</text><text x="532" y="74" fill="#aaa">structured outputs</text><text x="782" y="56">Evaluation layer</text><text x="782" y="74" fill="#aaa">8 failure modes · rate diff</text><text x="1052" y="56">BigQuery</text><text x="1052" y="74" fill="#aaa">SCD2 · nightly</text><text x="430" y="8" fill="#aaa">schema-constrained JSON</text></g>
-      </svg>
-      </div>
-      <div style="border-top: 1px solid #fff">
-        <div class="nda">
-          <div><h4>Tarifflo Inc. <span class="label" style="color: #aaa; margin-left: 8px">YC-backed · Provo, UT</span></h4><div class="label" style="color: #aaa; margin-top: 6px">AI Engineer Co-op · May 2025 - Jan 2026</div></div>
-          <p>Proposed and built a production Vertex AI Gemini pipeline that turns tariff legal text (code ranges, exceptions, country exclusions) into schema-constrained JSON for a live duty-rate product, replacing a regex parser that broke on nearly every revision. Designed retrieval so each call sees only one code's subchapter and history. Built the evaluation layer: regression tests from 8 real failure modes plus an automated diff against an independent rate source, with zero unrecovered incidents across 23 regulatory revisions. Owned a customer-reported incident end to end when Gemini 1.5 was retired.</p>
-          <p class="mono" style="font-size: 12px; color: #aaa">Vertex AI · Gemini 2.0 Flash · BigQuery ETL, 500K+ records, SCD2 · data-quality gates · latency 40 s → 20 s</p>
-          <button class="label tag ndabtn" type="button" data-nda>NDA ↗</button>
-        </div>
-        <div class="nda">
-          <div><h4>Banerjee Lab, ASU-Mayo Clinic Arizona <span class="label" style="color: #aaa; margin-left: 8px">NIH-funded</span></h4><div class="label" style="color: #aaa; margin-top: 6px">Research Assistant · Jan - Oct 2026</div></div>
-          <p>Fine-tuned an ImageNet-pretrained, two-head MobileNetV2 in PyTorch to read pH and lactate from a microfluidic sensor for on-device iOS inference: 99.3% accuracy on both on a held-out set; augmentation raised both-correct accuracy from 90.7% to 98.5%. Built the 1,792-image dataset; after real-world underperformance, worked with the PI to identify collector bias and retrained on multi-collector data. Evaluated beyond accuracy with Grad-CAM++ and a perturbation study, finding a weakness at intermediate values that app testing confirmed (100% vs 48%).</p>
-          <p class="mono" style="font-size: 12px; color: #aaa">PyTorch · MobileNetV2 · Grad-CAM++ · on-device inference</p>
-          <button class="label tag ndabtn" type="button" data-nda>Pre-publication ↗</button>
-        </div>
-        <div class="nda">
-          <div><h4>Maveric Systems Ltd. <span class="label" style="color: #aaa; margin-left: 8px">Client: Citi</span></h4><div class="label" style="color: #aaa; margin-top: 6px">Associate Software Engineer · Feb 2021 - Jul 2024 · Bengaluru</div></div>
-          <p>Worked directly with Citi stakeholders to gather requirements, resolve data discrepancies and lead UAT for regulatory data-migration releases. Architected a reusable Python validation framework for 4-40 GB financial data transfers across 7 regions, integrated into CI/CD. Built diagnostics tooling for discrepancy investigation and a FinBERT news-sentiment proof of concept.</p>
-          <p class="mono" style="font-size: 12px; color: #aaa">Python · Jenkins · Bitbucket · UAT lead · FinBERT</p>
-          <button class="label tag ndabtn" type="button" data-nda>NDA ↗</button>
-        </div>
-      </div>
-      <div class="label" style="color: #aaa; margin: 40px 0 12px">More, on request</div>
-      <div style="border-bottom: 1px solid #444">
-        <div class="more"><span style="font-weight: 500">Multimodal chest X-ray analysis &amp; report generation</span><span style="color: #ccc">Team, ASU final project. Multi-view ConvNeXt classifier for 14 findings on 44K MIMIC-CXR studies with patient-wise splits and per-label thresholds (0.71 micro-F1 on holdout), plus retrieval-based report generation.</span><button class="label tag ndabtn" type="button" data-nda>Ask me ↗</button></div>
-        <div class="more"><span style="font-weight: 500">Diabetic retinopathy detection</span><span style="color: #ccc">Data Science Open Lab, ASU. CNN classifier for 5-level severity grading on APTOS 2019 retinal fundus images (TensorFlow/Keras), with background removal and data augmentation.</span><button class="label tag ndabtn" type="button" data-nda>Ask me ↗</button></div>
-        <div class="more"><span style="font-weight: 500">RAG chunking &amp; retrieval comparison</span><span style="color: #ccc">Team, ASU CSE 511. Built the late-chunking and retrieval modules, FAISS index, and Streamlit UI comparing four chunking strategies.</span><button class="label tag ndabtn" type="button" data-nda>Ask me ↗</button></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HIRE -->
-  <section id="hire" class="wrap" style="padding-top: clamp(56px, 7vw, 88px); padding-bottom: clamp(48px, 6vw, 72px)">
-    <div class="g12" style="align-items: end; row-gap: 32px">
-      <div style="grid-column: 1 / 9; min-width: 0">
-        <div class="label" style="margin-bottom: 20px">05 · Contact</div>
-        <h2 style="margin: 0; font-size: clamp(34px, 5vw, 64px); line-height: 0.98; letter-spacing: -0.04em; font-weight: 500">If the work resonates, let's talk.</h2>
-        <p class="lede" style="margin-top: 24px; max-width: 560px; font-size: 18px">Open to AI / ML engineering and applied research roles in 2026. The NDA work is easiest to explain on a call.</p>
-        <div style="display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap">
-          <a class="btn solid" href="mailto:sniresh@asu.edu">sniresh@asu.edu</a>
-          <a class="btn" href="https://linkedin.com/in/sushma-n" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn" href="https://github.com/Sushmaniresh" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn" href="https://sushmaniresh.substack.com" target="_blank" rel="noopener">Substack ↗</a>
-          <a class="btn" href="https://x.com/SushmaNiresh" target="_blank" rel="noopener">X ↗</a>
-          <a class="btn" href="https://leetcode.com/u/sushmaniresh" target="_blank" rel="noopener">LeetCode ↗</a>
-          <a class="btn" href="https://www.kaggle.com/sushmaniresh" target="_blank" rel="noopener">Kaggle ↗</a>
-          <a class="btn" href="Sushma_Niresh_Resume.pdf">Résumé ↓</a>
-        </div>
-      </div>
-      <div style="grid-column: 9 / 13; justify-self: end">
-        <pre class="mono" aria-hidden="true" style="margin: 0; font-size: 12px; line-height: 1.25; letter-spacing: 0.12em; color: #111">. . : : + + # # + + : : . .
-. : : + + # @ @ # + + : : .
-: : + + # @ @ @ @ # + + : :
-. : : + + # @ @ # + + : : .
-. . : : + + # # + + : : . .</pre>
-      </div>
-    </div>
-  </section>
-
-  <footer class="wrap" style="border-top: 1px solid #111; padding-top: 16px; padding-bottom: 32px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px">
-    <span class="label">Sushma Niresh · AI / ML Engineer · Philadelphia, PA</span>
-    <span class="label">Set in Inter Tight &amp; JetBrains Mono · 12-column grid · 2026</span>
-  </footer>
-</div>
-
-<div class="toast" id="toast" role="status" aria-live="polite" hidden><span class="toast-ico" aria-hidden="true"></span><span id="toast-msg"></span><button class="toast-x" type="button" aria-label="Dismiss">ESC</button></div>
-<div class="backdrop" id="nda" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="nda-h"><div class="label" style="margin-bottom:10px">Under NDA</div><h3 id="nda-h">This one is easier to explain on a call.</h3><p>What's public is on this page and the résumé. The rest, happily, in conversation.</p><div class="modal-actions"><a class="btn solid" href="mailto:sniresh@asu.edu">Email</a><a class="btn" href="https://linkedin.com/in/sushma-n" target="_blank" rel="noopener">LinkedIn ↗</a><button class="btn" type="button" data-close>Close</button></div></div></div>
-<script src="site.js"></script>
+<script>
+const D={"p": [{"cats": "llm evals", "href": "https://github.com/Sushmaniresh/llm-evaluation-system", "art": "<img src=\"img/eval-dashboard.jpg\" alt=\"Dashboard comparing four retrieval settings\">", "tag": "Featured \u00b7 LLM evals", "title": "Grading a RAG app with an LLM judge", "sc": "s-code", "st": "Code", "desc": "A LangChain agent answers 20 golden questions; DeepEval scores every answer on 4 metrics, judged against the exact chunks retrieved. A k = 1/2/3/5 sweep picked k = 3, exposed a retrieval-ranking miss, and caught the judge marking a correct answer wrong.", "chips": ["DeepEval", "LangChain", "gpt-4o", "Streamlit"]}, {"cats": "llm", "href": "https://github.com/Sushmaniresh/production-rag-aws-bedrock", "art": "<svg viewBox=\"0 0 400 220\"><rect width=\"400\" height=\"220\" fill=\"#e7f3f8\"/><g font-family=\"JetBrains Mono,monospace\" font-size=\"11\" text-anchor=\"middle\"><rect x=\"18\" y=\"90\" width=\"80\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#2b7a99\"/><text x=\"58\" y=\"114\">S3 docs</text><rect x=\"116\" y=\"90\" width=\"80\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#2b7a99\"/><text x=\"156\" y=\"114\">Pinecone</text><rect x=\"214\" y=\"90\" width=\"84\" height=\"40\" rx=\"8\" fill=\"#2b7a99\"/><text x=\"256\" y=\"114\" fill=\"#fff\">LangGraph</text><rect x=\"316\" y=\"90\" width=\"66\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#2b7a99\"/><text x=\"349\" y=\"114\">Nova</text><text x=\"256\" y=\"58\" fill=\"#e2483a\">guardrails \u00b7 human review</text><text x=\"256\" y=\"172\" fill=\"#555\">Postgres memory + audit</text></g><g stroke=\"#2b7a99\" stroke-width=\"1.5\" fill=\"none\"><path d=\"M98 110H116M196 110H214M298 110H316\"/><path d=\"M256 64V90M256 130V158\" stroke-dasharray=\"3 3\"/></g></svg>", "tag": "RAG \u00b7 AWS", "title": "Document Q&amp;A on AWS Bedrock", "sc": "s-wip", "st": "In progress", "desc": "Rebuilding a production-style RAG app step by step (from DSwithBappy's ATLAS course): LangGraph, Pinecone, guardrails, human review.", "chips": ["Bedrock", "FastAPI", "Pinecone"]}, {"cats": "llm", "href": "https://github.com/Sushmaniresh/Multimodal-HTS-Classifier", "art": "<svg viewBox=\"0 0 400 220\"><rect width=\"400\" height=\"220\" fill=\"#f3efff\"/><rect x=\"28\" y=\"62\" width=\"86\" height=\"86\" rx=\"10\" fill=\"#fff\" stroke=\"#6d4fd8\"/><path d=\"M44 132l22-30 16 20 12-14 16 24z\" fill=\"#c9bcf7\"/><circle cx=\"92\" cy=\"84\" r=\"8\" fill=\"#c9bcf7\"/><g fill=\"none\" stroke=\"#6d4fd8\" stroke-width=\"1.5\"><path d=\"M118 105H150M258 105H286\"/><path d=\"M144 100l6 5-6 5M280 100l6 5-6 5\"/></g><rect x=\"152\" y=\"80\" width=\"104\" height=\"50\" rx=\"8\" fill=\"#fff\" stroke=\"#6d4fd8\"/><text x=\"204\" y=\"102\" text-anchor=\"middle\" font-family=\"JetBrains Mono,monospace\" font-size=\"11\">BLIP caption</text><text x=\"204\" y=\"119\" text-anchor=\"middle\" font-family=\"JetBrains Mono,monospace\" font-size=\"11\">+ GPT-4</text><rect x=\"288\" y=\"84\" width=\"92\" height=\"42\" rx=\"8\" fill=\"#6d4fd8\"/><text x=\"334\" y=\"110\" text-anchor=\"middle\" font-family=\"JetBrains Mono,monospace\" font-size=\"12\" fill=\"#fff\">6109.10.00</text><text x=\"334\" y=\"150\" text-anchor=\"middle\" font-family=\"JetBrains Mono,monospace\" font-size=\"10\" fill=\"#6d4fd8\">10-digit HTS code</text></svg>", "tag": "Multimodal LLM", "title": "Tariff codes from a product photo", "sc": "s-code", "st": "Code", "desc": "BLIP captions an image, GPT-4 suggests the HTS code, with uncertainty handling and alternate codes.", "chips": ["BLIP", "GPT-4"]}, {"cats": "llm", "href": "#", "art": "<svg viewBox=\"0 0 400 220\"><rect width=\"400\" height=\"220\" fill=\"#fff6e5\"/><g font-family=\"JetBrains Mono,monospace\" font-size=\"11\" text-anchor=\"middle\" fill=\"#7a4a00\"><text x=\"65\" y=\"200\">regular</text><text x=\"155\" y=\"200\">meta</text><text x=\"245\" y=\"200\">late</text><text x=\"335\" y=\"200\">contextual</text></g><g fill=\"#f5a623\"><rect x=\"40\" y=\"40\" width=\"50\" height=\"16\" rx=\"3\"/><rect x=\"40\" y=\"62\" width=\"50\" height=\"16\" rx=\"3\"/><rect x=\"40\" y=\"84\" width=\"50\" height=\"16\" rx=\"3\"/><rect x=\"40\" y=\"106\" width=\"50\" height=\"16\" rx=\"3\"/><rect x=\"40\" y=\"128\" width=\"50\" height=\"16\" rx=\"3\"/><rect x=\"130\" y=\"40\" width=\"50\" height=\"30\" rx=\"3\"/><rect x=\"130\" y=\"76\" width=\"50\" height=\"40\" rx=\"3\"/><rect x=\"130\" y=\"122\" width=\"50\" height=\"22\" rx=\"3\"/><rect x=\"220\" y=\"40\" width=\"50\" height=\"104\" rx=\"3\" opacity=\".5\"/><rect x=\"220\" y=\"66\" width=\"50\" height=\"10\" rx=\"2\" fill=\"#ff6b5b\"/><rect x=\"220\" y=\"102\" width=\"50\" height=\"10\" rx=\"2\" fill=\"#ff6b5b\"/><rect x=\"310\" y=\"40\" width=\"50\" height=\"22\" rx=\"3\"/><rect x=\"310\" y=\"68\" width=\"50\" height=\"22\" rx=\"3\"/><rect x=\"310\" y=\"96\" width=\"50\" height=\"22\" rx=\"3\"/><rect x=\"310\" y=\"124\" width=\"50\" height=\"22\" rx=\"3\"/></g></svg>", "tag": "RAG \u00b7 ASU team project", "title": "Four chunking strategies, side by side", "sc": "s-priv", "st": "Ask me", "desc": "Built the late-chunking and retrieval modules, FAISS index and the Streamlit app comparing all four.", "chips": ["FAISS", "Llama 3.2", "Streamlit"]}, {"cats": "llm", "href": "https://github.com/Sushmaniresh/Research_Paper_Summarizer", "art": "<svg viewBox=\"0 0 400 220\"><rect width=\"400\" height=\"220\" fill=\"#eef7ee\"/><rect x=\"40\" y=\"40\" width=\"96\" height=\"130\" rx=\"6\" fill=\"#fff\" stroke=\"#2f855a\"/><g fill=\"#cfe8d5\"><rect x=\"54\" y=\"58\" width=\"68\" height=\"6\"/><rect x=\"54\" y=\"72\" width=\"60\" height=\"6\"/><rect x=\"54\" y=\"86\" width=\"68\" height=\"6\"/><rect x=\"54\" y=\"100\" width=\"48\" height=\"6\"/><rect x=\"54\" y=\"114\" width=\"64\" height=\"6\"/><rect x=\"54\" y=\"128\" width=\"56\" height=\"6\"/></g><path d=\"M150 105H196\" stroke=\"#2f855a\" stroke-width=\"1.5\"/><path d=\"M190 100l6 5-6 5\" fill=\"none\" stroke=\"#2f855a\" stroke-width=\"1.5\"/><g font-family=\"JetBrains Mono,monospace\" font-size=\"11\" fill=\"#1f5135\"><rect x=\"206\" y=\"40\" width=\"160\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#2f855a\"/><text x=\"218\" y=\"58\">Objectives</text><rect x=\"206\" y=\"74\" width=\"160\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#2f855a\"/><text x=\"218\" y=\"92\">Methodology</text><rect x=\"206\" y=\"108\" width=\"160\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#2f855a\"/><text x=\"218\" y=\"126\">Key findings</text><rect x=\"206\" y=\"142\" width=\"160\" height=\"28\" rx=\"6\" fill=\"#2f855a\"/><text x=\"218\" y=\"160\" fill=\"#fff\">Conclusions</text></g></svg>", "tag": "LLM app", "title": "Research paper \u2192 structured summary", "sc": "s-code", "st": "Code", "desc": "Upload a PDF; Claude returns objectives, methods, findings and conclusions.", "chips": ["Claude API", "Streamlit"]}, {"cats": "llm", "href": "https://github.com/Sushmaniresh/AI_Agent_for_Education", "art": "<svg viewBox=\"0 0 400 220\"><rect width=\"400\" height=\"220\" fill=\"#fdf0f6\"/><rect x=\"40\" y=\"40\" width=\"190\" height=\"140\" rx=\"10\" fill=\"#fff\" stroke=\"#c2255c\"/><path d=\"M40 70H230\" stroke=\"#c2255c\"/><g fill=\"#fcc2d7\"><rect x=\"54\" y=\"82\" width=\"40\" height=\"18\" rx=\"4\"/><rect x=\"104\" y=\"82\" width=\"62\" height=\"18\" rx=\"4\" fill=\"#c2255c\"/><rect x=\"54\" y=\"110\" width=\"76\" height=\"18\" rx=\"4\"/><rect x=\"140\" y=\"110\" width=\"40\" height=\"18\" rx=\"4\"/><rect x=\"54\" y=\"138\" width=\"52\" height=\"18\" rx=\"4\" fill=\"#c2255c\"/><rect x=\"116\" y=\"138\" width=\"60\" height=\"18\" rx=\"4\"/></g><g font-family=\"JetBrains Mono,monospace\" font-size=\"11\" fill=\"#a61e4d\"><text x=\"252\" y=\"76\">schedule</text><text x=\"252\" y=\"102\">professors</text><text x=\"252\" y=\"128\">productivity</text><text x=\"252\" y=\"154\">mood check-in</text></g><g fill=\"#c2255c\"><circle cx=\"244\" cy=\"72\" r=\"3\"/><circle cx=\"244\" cy=\"98\" r=\"3\"/><circle cx=\"244\" cy=\"124\" r=\"3\"/><circle cx=\"244\" cy=\"150\" r=\"3\"/></g></svg>", "tag": "Agent", "title": "A student assistant agent", "sc": "s-code", "st": "Code", "desc": "Schedule optimization, professor recommendations, productivity and mood tracking.", "chips": ["Python", "agents"]}, {"cats": "ml", "href": "#", "art": "<svg viewBox=\"0 0 400 200\"><rect width=\"400\" height=\"200\" fill=\"#f1f3f5\"/><rect x=\"40\" y=\"26\" width=\"120\" height=\"148\" rx=\"8\" fill=\"#343a40\"/><ellipse cx=\"78\" cy=\"96\" rx=\"22\" ry=\"44\" fill=\"#868e96\"/><ellipse cx=\"122\" cy=\"96\" rx=\"22\" ry=\"44\" fill=\"#868e96\"/><g font-family=\"JetBrains Mono,monospace\" font-size=\"10.5\" fill=\"#343a40\"><text x=\"190\" y=\"44\">14 findings</text></g><g fill=\"#ced4da\"><rect x=\"190\" y=\"56\" width=\"150\" height=\"9\" rx=\"2\"/><rect x=\"190\" y=\"72\" width=\"110\" height=\"9\" rx=\"2\"/><rect x=\"190\" y=\"88\" width=\"130\" height=\"9\" rx=\"2\" fill=\"#ff6b5b\"/><rect x=\"190\" y=\"104\" width=\"80\" height=\"9\" rx=\"2\"/><rect x=\"190\" y=\"120\" width=\"140\" height=\"9\" rx=\"2\"/><rect x=\"190\" y=\"136\" width=\"96\" height=\"9\" rx=\"2\"/></g><text x=\"190\" y=\"170\" font-family=\"JetBrains Mono,monospace\" font-size=\"10.5\" fill=\"#343a40\">44K studies \u00b7 0.71 micro-F1</text></svg>", "tag": "Healthcare \u00b7 ASU team project", "title": "Chest X-ray findings + report generation", "sc": "s-priv", "st": "Ask me", "desc": "Multi-view ConvNeXt for 14 findings on 44K studies, plus retrieval-based report generation.", "chips": ["ConvNeXt", "retrieval"]}, {"cats": "ml", "href": "https://github.com/Sushmaniresh/diabetic-retinopathy", "art": "<svg viewBox=\"0 0 400 200\"><rect width=\"400\" height=\"200\" fill=\"#fff0f0\"/><circle cx=\"120\" cy=\"100\" r=\"64\" fill=\"#f08c6c\"/><circle cx=\"120\" cy=\"100\" r=\"64\" fill=\"url(#rg)\"/><defs><radialGradient id=\"rg\"><stop offset=\"0\" stop-color=\"#ffd8a8\"/><stop offset=\"1\" stop-color=\"#d9480f\" stop-opacity=\".6\"/></radialGradient></defs><circle cx=\"146\" cy=\"92\" r=\"10\" fill=\"#fff3bf\"/><path d=\"M120 100c-30-20-40-30-50-34M120 100c20-30 30-36 42-40M120 100c-24 24-30 36-34 46M120 100c26 18 36 30 40 40\" stroke=\"#a61e4d\" stroke-width=\"1.5\" fill=\"none\"/><g font-family=\"JetBrains Mono,monospace\" font-size=\"11\" fill=\"#a61e4d\"><text x=\"230\" y=\"66\">grade 0 \u2192 4</text><text x=\"230\" y=\"96\">QWK 0.903</text><text x=\"230\" y=\"126\">ConvNeXt baseline</text></g></svg>", "tag": "Healthcare \u00b7 computer vision", "title": "Diabetic retinopathy grading", "sc": "s-code", "st": "Complete", "desc": "ConvNeXt grades diabetic retinopathy 0 to 4 on APTOS 2019: QWK 0.903 on 730 test images across 3 seeds, with a duplicate-aware split so near-identical images never leak between train and test.", "chips": ["PyTorch", "ConvNeXt", "QWK 0.903"]}, {"cats": "ml", "href": "ecg.html", "art": "<svg viewBox=\"0 0 400 200\"><rect width=\"400\" height=\"200\" fill=\"#fdecef\"/><path fill=\"none\" stroke=\"#d6336c\" stroke-width=\"2\" stroke-linejoin=\"round\" d=\"M0 110 H40 Q50 98 60 110 H90 L95 116 L102 40 L109 128 L114 110 H150 Q166 86 182 110 H230 Q240 98 250 110 H280 L285 116 L292 40 L299 128 L304 110 H340 Q356 86 372 110 H400\"/><text x=\"16\" y=\"186\" font-family=\"JetBrains Mono,monospace\" font-size=\"10.5\" fill=\"#a61e4d\">MIT-BIH \u00b7 1D-CNN \u00b7 BiLSTM</text></svg>", "tag": "Biomedical signals", "title": "ECG arrhythmia, beat by beat", "sc": "s-code", "st": "Code", "desc": "Filtering and HRV, five classical models, then 1D-CNN and BiLSTM, chosen on macro-F1.", "chips": ["TensorFlow", "XGBoost"]}, {"cats": "ml", "href": "wake-word.html", "art": "<svg viewBox=\"0 0 400 200\"><rect width=\"400\" height=\"200\" fill=\"#eef0ff\"/><g fill=\"#5b5bd6\"><rect x=\"40\" y=\"95\" width=\"10\" height=\"20\" rx=\"3\"/><rect x=\"58\" y=\"80\" width=\"10\" height=\"50\" rx=\"3\"/><rect x=\"76\" y=\"60\" width=\"10\" height=\"90\" rx=\"3\"/><rect x=\"94\" y=\"75\" width=\"10\" height=\"60\" rx=\"3\"/><rect x=\"112\" y=\"50\" width=\"10\" height=\"110\" rx=\"3\"/><rect x=\"130\" y=\"70\" width=\"10\" height=\"70\" rx=\"3\"/><rect x=\"148\" y=\"88\" width=\"10\" height=\"34\" rx=\"3\"/><rect x=\"166\" y=\"98\" width=\"10\" height=\"14\" rx=\"3\"/></g><circle cx=\"290\" cy=\"105\" r=\"46\" fill=\"none\" stroke=\"#5b5bd6\" stroke-width=\"2\"/><text x=\"290\" y=\"101\" text-anchor=\"middle\" font-family=\"JetBrains Mono,monospace\" font-size=\"20\" font-weight=\"700\" fill=\"#5b5bd6\">377</text><text x=\"290\" y=\"121\" text-anchor=\"middle\" font-family=\"JetBrains Mono,monospace\" font-size=\"11\" fill=\"#5b5bd6\">params</text></svg>", "tag": "Speech \u00b7 edge", "title": "A wake word in 377 parameters", "sc": "s-code", "st": "Code", "desc": "Offline, real-time detection from log-mel spectrograms; CNN vs RepCNN vs CRNN.", "chips": ["PyTorch", "edge"]}, {"cats": "ml", "href": "emg.html", "art": "<svg viewBox=\"0 0 400 200\"><rect width=\"400\" height=\"200\" fill=\"#e6fcf5\"/><g fill=\"none\" stroke=\"#0ca678\" stroke-width=\"1.6\"><path d=\"M20 45h40l6-12 5 20 4-14 5 10h40l5-18 4 26 5-12 4 8h60\"/><path d=\"M20 80h50l6-8 5 14 4-10 5 6h40l5-14 4 20 5-8 4 6h50\"/><path d=\"M20 115h30l6-18 5 26 4-14 5 10h50l5-10 4 14 5-8 4 6h60\"/><path d=\"M20 150h60l6-10 5 16 4-10 5 6h30l5-20 4 28 5-10 4 6h50\"/></g><g fill=\"#0ca678\"><circle cx=\"320\" cy=\"75\" r=\"5\"/><circle cx=\"340\" cy=\"65\" r=\"5\"/><circle cx=\"332\" cy=\"91\" r=\"5\"/><circle cx=\"360\" cy=\"125\" r=\"5\" fill=\"#ff6b5b\"/><circle cx=\"376\" cy=\"139\" r=\"5\" fill=\"#ff6b5b\"/></g></svg>", "tag": "Biometrics", "title": "Can a forearm be a password?", "sc": "s-code", "st": "Code", "desc": "Surface EMG from 43 people; 76% identification, and why that isn't authentication yet.", "chips": ["scikit-learn"]}, {"cats": "ml", "href": "nyc-taxi.html", "art": "<svg viewBox=\"0 0 400 200\"><rect width=\"400\" height=\"200\" fill=\"#fff9db\"/><g fill=\"#f08c00\"><circle cx=\"150\" cy=\"60\" r=\"4\"/><circle cx=\"170\" cy=\"60\" r=\"7\"/><circle cx=\"190\" cy=\"60\" r=\"9\"/><circle cx=\"210\" cy=\"60\" r=\"6\"/><circle cx=\"140\" cy=\"88\" r=\"5\"/><circle cx=\"162\" cy=\"88\" r=\"10\"/><circle cx=\"186\" cy=\"88\" r=\"13\"/><circle cx=\"210\" cy=\"88\" r=\"10\"/><circle cx=\"232\" cy=\"88\" r=\"5\"/><circle cx=\"150\" cy=\"118\" r=\"6\"/><circle cx=\"172\" cy=\"118\" r=\"9\"/><circle cx=\"196\" cy=\"118\" r=\"8\"/><circle cx=\"218\" cy=\"118\" r=\"5\"/><circle cx=\"170\" cy=\"144\" r=\"3\"/><circle cx=\"190\" cy=\"144\" r=\"4\"/><circle cx=\"320\" cy=\"140\" r=\"9\" fill=\"#ff6b5b\"/></g><text x=\"306\" y=\"170\" font-family=\"JetBrains Mono,monospace\" font-size=\"10.5\" fill=\"#a15c00\">JFK</text><text x=\"16\" y=\"188\" font-family=\"JetBrains Mono,monospace\" font-size=\"10.5\" fill=\"#a15c00\">2.96M trips \u00b7 KDE hotspots</text></svg>", "tag": "Spatial statistics", "title": "Where New York hails a cab", "sc": "s-code", "st": "Code", "desc": "2.96M trips, KDE hotspots and a two-way ANOVA on hour \u00d7 day.", "chips": ["pandas", "Folium"]}, {"cats": "ml", "href": "https://github.com/Sushmaniresh/Label-Conditioned-Robot-Vision", "art": "<svg viewBox=\"0 0 400 200\"><rect width=\"400\" height=\"200\" fill=\"#f8f0fc\"/><g font-family=\"JetBrains Mono,monospace\" font-size=\"26\" font-weight=\"700\" fill=\"#9c36b5\" text-anchor=\"middle\"><text x=\"140\" y=\"70\">0</text><text x=\"190\" y=\"70\">1</text><text x=\"240\" y=\"70\">2</text><text x=\"290\" y=\"70\">3</text><text x=\"140\" y=\"120\" opacity=\".7\">4</text><text x=\"190\" y=\"120\" opacity=\".7\">5</text><text x=\"240\" y=\"120\" opacity=\".7\">6</text><text x=\"290\" y=\"120\" opacity=\".7\">7</text></g><rect x=\"30\" y=\"60\" width=\"64\" height=\"30\" rx=\"6\" fill=\"#9c36b5\"/><text x=\"62\" y=\"80\" text-anchor=\"middle\" font-family=\"JetBrains Mono,monospace\" font-size=\"11\" fill=\"#fff\">label \u2192</text><text x=\"16\" y=\"186\" font-family=\"JetBrains Mono,monospace\" font-size=\"10.5\" fill=\"#862e9c\">conditional GAN \u00b7 controllability</text></svg>", "tag": "Generative vision", "title": "Label-conditioned robot vision", "sc": "s-code", "st": "Code", "desc": "Conditional GANs that generate images from labels, studying controllability and failure modes.", "chips": ["cGAN", "PyTorch"]}], "x": [{"c": "#e8590c", "l": "HC", "r": "Data Scientist (part-time)", "co": "Holiday Channel", "d": "Oct 2026 \u2013 now", "b": ["Built an LLM-based keyword classifier and evaluated it against hand-labeled test and holdout sets.", "Collected, cleaned and de-duplicated the keyword datasets per holiday."], "ch": ["LLMs", "Python", "evaluation"]}, {"c": "#3b5bdb", "l": "BL", "r": "Research Assistant", "co": "Banerjee Lab \u00b7 ASU\u2013Mayo Clinic", "d": "Jan \u2013 Oct 2026", "b": ["Shipped a MobileNetV2 model for on-device iOS inference (99.3% held-out accuracy).", "Evaluated beyond accuracy with Grad-CAM++ and a perturbation study: reliable at extreme values, weak at intermediate ones, which real-world app testing confirmed (100% vs 48% correct)."], "ch": ["PyTorch", "MobileNetV2", "Grad-CAM++", "iOS"]}, {"c": "#475569", "l": "T", "r": "AI Engineer Co-op", "co": "Tarifflo \u00b7 YC-backed", "d": "May 2025 \u2013 Jan 2026", "b": ["Owned the core LLM pipeline: tariff legal text \u2192 schema-validated JSON for a live product.", "Built the evals layer from 8 real failure modes; designed retrieval and model routing (Gemini Flash / Pro).", "BigQuery ETL for 500K+ records with SCD2; cut query latency 50%."], "ch": ["Vertex AI", "Gemini", "BigQuery", "evals"]}, {"c": "#0b7285", "l": "M", "r": "Intern \u2192 Associate SE", "co": "Maveric Systems \u00b7 client Citi", "d": "Feb 2021 \u2013 Jul 2024", "b": ["Built a config-driven Python validation framework for 4\u201340 GB transfers across 7 regions, wired into CI/CD.", "Worked for a year with Citi's engineering and business teams; ran UAT through sign-off."], "ch": ["Python", "Jenkins", "UAT"]}, {"c": "#8c1d40", "l": "ASU", "r": "M.S. Data Science", "co": "Arizona State University \u00b7 GPA 3.73", "d": "Aug 2024 \u2013 May 2026", "b": ["Coursework: Statistical Machine Learning, Generative AI: Theory & Practice, Data Processing at Scale.", "B.E. Electronics & Communication, JSS S&T University (SJCE), CGPA 8.64/10."], "ch": ["GenAI", "Statistical ML"]}]};
+const REAL={6:'<img class="real" src="img/anime-xray.svg" alt="Illustrated chest X-ray with a detected finding">',7:'<img class="real" src="img/anime-eye.svg" alt="Anime-style eye scanned into a retina image">'};
+for(const k in REAL){D.p[k].art=REAL[k];const t=document.querySelector('.pt[data-i="'+k+'"] .pa');if(t)t.innerHTML=REAL[k];}
+const mod=document.getElementById('mod'),ma=document.getElementById('ma'),mc=document.getElementById('mc');
+const chips=a=>'<div class="chips">'+a.map(c=>'<span class="chip">'+c+'</span>').join('')+'</div>';
+function openP(i){const o=D.p[i];
+ ma.style.background='#0b1020';
+ ma.innerHTML=i===0?'<img src="img/eval-dashboard.jpg" alt="">':o.art; ma.querySelectorAll('svg').forEach(s=>s.setAttribute('preserveAspectRatio','xMidYMid slice'));
+ mc.innerHTML='<div class="tg">'+o.tag+'</div><h3>'+o.title+(o.st?' <span class="st '+o.sc+'" style="font-size:12px;vertical-align:3px">'+o.st+'</span>':'')+'</h3><p>'+o.desc+'</p>'+chips(o.chips)+(o.href&&o.href!=='#'?'<a class="go" href="'+o.href+'">'+(o.href.startsWith('http')?'View code ↗':'Read the write-up →')+'</a>':'<span style="color:#9ca3af;font-size:13px">Happy to walk through this on a call.</span>');
+ mod.classList.add('on');}
+function openX(i){const o=D.x[i];
+ ma.style.background=o.c; ma.innerHTML='<div style="color:#fff;font-weight:800;font-size:54px;font-family:Inter">'+o.l+'</div>';
+ mc.innerHTML='<div class="tg">'+o.d+'</div><h3>'+o.r+'</h3><p style="margin:0;color:var(--ad);font-weight:600">'+o.co+'</p><ul>'+o.b.map(b=>'<li>'+b+'</li>').join('')+'</ul>'+chips(o.ch);
+ mod.classList.add('on');}
+document.querySelectorAll('[data-i]').forEach(e=>e.addEventListener('click',()=>openP(+e.dataset.i)));
+document.querySelectorAll('[data-x]').forEach(e=>e.addEventListener('click',()=>openX(+e.dataset.x)));
+mod.addEventListener('click',e=>{if(e.target===mod||e.target.id==='x')mod.classList.remove('on')});
+addEventListener('keydown',e=>{if(e.key==='Escape')mod.classList.remove('on');if(e.key==='Enter'&&document.activeElement.classList.contains('ft'))openP(0)});
+document.querySelectorAll('.pa svg').forEach(s=>s.setAttribute('preserveAspectRatio','xMidYMid slice'));
+document.querySelectorAll('.pa').forEach(a=>{const r=a.querySelector('svg > rect');if(r)a.style.background=r.getAttribute('fill');});
+document.getElementById('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ document.querySelectorAll('#fl button').forEach(x=>x.classList.toggle('on',x===b));
+ document.querySelectorAll('.pt').forEach(t=>t.classList.toggle('hide',b.dataset.f!=='all'&&!t.dataset.c.split(' ').includes(b.dataset.f)));});
+const L=["I build LLM systems","I write the evals","I build RAG pipelines","I ship to production"];
+const tw=document.getElementById('tw');let li=0,ci=L[0].length,del=true;
+setTimeout(function k(){if(del){ci--;if(ci<0){del=false;li=(li+1)%L.length;ci=0}}else{ci++;if(ci>L[li].length){del=true;ci=L[li].length;return setTimeout(k,1600)}}tw.textContent=L[li].slice(0,Math.max(ci,0));setTimeout(k,del?40:85)},2000);
+</script>
 </body>
 </html>

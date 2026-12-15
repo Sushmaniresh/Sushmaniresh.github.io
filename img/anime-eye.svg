@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+<defs>
+<radialGradient id="bg" cx="35%" cy="50%" r="80%"><stop offset="0" stop-color="#1b1640"/><stop offset="1" stop-color="#070a16"/></radialGradient>
+<radialGradient id="iris" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#7cf3ff"/><stop offset=".45" stop-color="#22a8e6"/><stop offset=".8" stop-color="#5b3fd6"/><stop offset="1" stop-color="#2a1677"/></radialGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12082e" stop-opacity=".85"/><stop offset=".45" stop-color="#12082e" stop-opacity="0"/></linearGradient>
+<radialGradient id="fund" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffcf8a"/><stop offset=".55" stop-color="#f0743c"/><stop offset="1" stop-color="#7a1f2b"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="eyeclip"><path d="M40 112 Q118 40 214 98 Q132 166 40 112Z"/></clipPath>
+</defs>
+<rect width="400" height="220" fill="url(#bg)"/>
+<g stroke="#a78bfa" stroke-opacity=".12"><path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M40 0V220M80 0V220M120 0V220M160 0V220M200 0V220M240 0V220M280 0V220M320 0V220M360 0V220"/></g>
+<!-- anime eye -->
+<path d="M40 112 Q118 40 214 98 Q132 166 40 112Z" fill="#f6f1ff"/>
+<g clip-path="url(#eyeclip)">
+<circle cx="128" cy="104" r="44" fill="url(#iris)"/>
+<circle cx="128" cy="104" r="44" fill="none" stroke="#1a0f4a" stroke-width="4"/>
+<g stroke="#bff8ff" stroke-opacity=".45" stroke-width="1.2"><path d="M128 66V80M150 72l-6 12M106 72l6 12M166 96l-13 4M90 96l13 4"/></g>
+<circle cx="128" cy="106" r="17" fill="#0b0626"/>
+<rect x="40" y="40" width="180" height="130" fill="url(#shade)"/>
+<ellipse cx="112" cy="86" rx="11" ry="8" fill="#fff" transform="rotate(-25 112 86)"/>
+<circle cx="146" cy="122" r="4.5" fill="#fff"/>
+<circle cx="104" cy="122" r="2.2" fill="#fff" opacity=".8"/>
+</g>
+<path d="M34 114 Q116 34 222 96" fill="none" stroke="#1a0f4a" stroke-width="7" stroke-linecap="round"/>
+<path d="M200 86l20 -14M212 94l22 -8M188 80l14 -18" stroke="#1a0f4a" stroke-width="5" stroke-linecap="round"/>
+<path d="M58 124 Q130 158 200 108" fill="none" stroke="#1a0f4a" stroke-width="2" stroke-opacity=".5"/>
+<path d="M60 52 Q120 18 196 46" fill="none" stroke="#1a0f4a" stroke-width="5" stroke-linecap="round"/>
+<!-- sparkles -->
+<g fill="#fff" filter="url(#glow)"><path d="M236 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M58 168l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" opacity=".8"/></g>
+<!-- scan beam to fundus -->
+<path d="M222 100 L286 70 M222 100 L286 154" stroke="#22d3ee" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<circle cx="326" cy="112" r="46" fill="url(#fund)"/>
+<circle cx="344" cy="104" r="9" fill="#fff4d1" opacity=".9"/>
+<g fill="none" stroke="#9b1c2e" stroke-width="2" stroke-linecap="round"><path d="M344 104c-20-6-36-2-52-12M344 104c-14 14-30 18-46 32M344 104c10-18 6-30-2-40M344 104c6 16 2 30-8 44"/></g>
+<g fill="#ffe08a"><circle cx="312" cy="96" r="2.4"/><circle cx="318" cy="132" r="2"/><circle cx="302" cy="118" r="1.8"/></g>
+<g fill="#b91c1c"><circle cx="326" cy="140" r="2.6"/><circle cx="308" cy="108" r="2"/></g>
+<g fill="none" stroke="#22d3ee" stroke-width="2" filter="url(#glow)"><path d="M272 62v-8h12M380 62v-8h-12M272 162v8h12M380 162v8h-12"/></g>
+<g font-family="JetBrains Mono,monospace" font-size="10.5" fill="#67e8f9"><text x="272" y="44">grade 0 → 4</text><text x="290" y="190">QWK 0.903</text></g>
+</svg>
